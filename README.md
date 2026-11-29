@@ -753,6 +753,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0685-redundant-connection-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0685-redundant-connection-ii) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Kasa1905/TheDSADiary/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Kasa1905/TheDSADiary/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Sorting
@@ -1956,6 +1957,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0547-number-of-provinces](https://github.com/Kasa1905/TheDSADiary/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/Kasa1905/TheDSADiary/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0685-redundant-connection-ii) |
+| [2076-process-restricted-friend-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/2076-process-restricted-friend-requests) |
 | [3310-remove-methods-from-project](https://github.com/Kasa1905/TheDSADiary/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Kasa1905/TheDSADiary/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Minimax
