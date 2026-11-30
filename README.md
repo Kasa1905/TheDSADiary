@@ -1286,6 +1286,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0691-stickers-to-spell-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0691-stickers-to-spell-word) |
 | [0692-top-k-frequent-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0692-top-k-frequent-words) |
 | [0696-count-binary-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/0696-count-binary-substrings) |
+| [0709-to-lower-case](https://github.com/Kasa1905/TheDSADiary/tree/master/0709-to-lower-case) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
