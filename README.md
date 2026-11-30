@@ -336,6 +336,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0699-falling-squares](https://github.com/Kasa1905/TheDSADiary/tree/master/0699-falling-squares) |
 | [0704-binary-search](https://github.com/Kasa1905/TheDSADiary/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/Kasa1905/TheDSADiary/tree/master/0705-design-hashset) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1128,6 +1129,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0691-stickers-to-spell-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0691-stickers-to-spell-word) |
 | [0692-top-k-frequent-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0692-top-k-frequent-words) |
 | [0697-degree-of-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0697-degree-of-an-array) |
+| [0705-design-hashset](https://github.com/Kasa1905/TheDSADiary/tree/master/0705-design-hashset) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
@@ -1625,6 +1627,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0460-lfu-cache](https://github.com/Kasa1905/TheDSADiary/tree/master/0460-lfu-cache) |
 | [0622-design-circular-queue](https://github.com/Kasa1905/TheDSADiary/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Kasa1905/TheDSADiary/tree/master/0641-design-circular-deque) |
+| [0705-design-hashset](https://github.com/Kasa1905/TheDSADiary/tree/master/0705-design-hashset) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Kasa1905/TheDSADiary/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Combinatorics
 |  |
@@ -2150,6 +2153,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0676-implement-magic-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/0677-map-sum-pairs) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Kasa1905/TheDSADiary/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0705-design-hashset](https://github.com/Kasa1905/TheDSADiary/tree/master/0705-design-hashset) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
@@ -2230,6 +2234,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0214-shortest-palindrome](https://github.com/Kasa1905/TheDSADiary/tree/master/0214-shortest-palindrome) |
 | [0336-palindrome-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/0336-palindrome-pairs) |
 | [0572-subtree-of-another-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0572-subtree-of-another-tree) |
+| [0705-design-hashset](https://github.com/Kasa1905/TheDSADiary/tree/master/0705-design-hashset) |
 | [3934-smallest-unique-subarray](https://github.com/Kasa1905/TheDSADiary/tree/master/3934-smallest-unique-subarray) |
 ## Z Algorithm
 |  |
