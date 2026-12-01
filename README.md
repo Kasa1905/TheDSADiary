@@ -1886,6 +1886,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0493-reverse-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/0493-reverse-pairs) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0699-falling-squares](https://github.com/Kasa1905/TheDSADiary/tree/master/0699-falling-squares) |
+| [0715-range-module](https://github.com/Kasa1905/TheDSADiary/tree/master/0715-range-module) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Kasa1905/TheDSADiary/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kasa1905/TheDSADiary/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -2056,6 +2057,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0493-reverse-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/0493-reverse-pairs) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/Kasa1905/TheDSADiary/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0699-falling-squares](https://github.com/Kasa1905/TheDSADiary/tree/master/0699-falling-squares) |
+| [0715-range-module](https://github.com/Kasa1905/TheDSADiary/tree/master/0715-range-module) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Kasa1905/TheDSADiary/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Quicksort
@@ -2179,6 +2181,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0705-design-hashset](https://github.com/Kasa1905/TheDSADiary/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kasa1905/TheDSADiary/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/Kasa1905/TheDSADiary/tree/master/0707-design-linked-list) |
+| [0715-range-module](https://github.com/Kasa1905/TheDSADiary/tree/master/0715-range-module) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
