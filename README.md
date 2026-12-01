@@ -339,6 +339,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0705-design-hashset](https://github.com/Kasa1905/TheDSADiary/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kasa1905/TheDSADiary/tree/master/0706-design-hashmap) |
 | [0710-random-pick-with-blacklist](https://github.com/Kasa1905/TheDSADiary/tree/master/0710-random-pick-with-blacklist) |
+| [0713-subarray-product-less-than-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0713-subarray-product-less-than-k) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1351,6 +1352,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0643-maximum-average-subarray-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Kasa1905/TheDSADiary/tree/master/0658-find-k-closest-elements) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/Kasa1905/TheDSADiary/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
+| [0713-subarray-product-less-than-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0713-subarray-product-less-than-k) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Kasa1905/TheDSADiary/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2747-count-zero-request-servers](https://github.com/Kasa1905/TheDSADiary/tree/master/2747-count-zero-request-servers) |
@@ -1408,6 +1410,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Kasa1905/TheDSADiary/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0704-binary-search](https://github.com/Kasa1905/TheDSADiary/tree/master/0704-binary-search) |
 | [0710-random-pick-with-blacklist](https://github.com/Kasa1905/TheDSADiary/tree/master/0710-random-pick-with-blacklist) |
+| [0713-subarray-product-less-than-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0713-subarray-product-less-than-k) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1686,6 +1689,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0525-contiguous-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0525-contiguous-array) |
 | [0528-random-pick-with-weight](https://github.com/Kasa1905/TheDSADiary/tree/master/0528-random-pick-with-weight) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/Kasa1905/TheDSADiary/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
+| [0713-subarray-product-less-than-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0713-subarray-product-less-than-k) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
