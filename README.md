@@ -338,6 +338,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0704-binary-search](https://github.com/Kasa1905/TheDSADiary/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/Kasa1905/TheDSADiary/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kasa1905/TheDSADiary/tree/master/0706-design-hashmap) |
+| [0710-random-pick-with-blacklist](https://github.com/Kasa1905/TheDSADiary/tree/master/0710-random-pick-with-blacklist) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -514,6 +515,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0670-maximum-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0670-maximum-swap) |
 | [0672-bulb-switcher-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0679-24-game) |
+| [0710-random-pick-with-blacklist](https://github.com/Kasa1905/TheDSADiary/tree/master/0710-random-pick-with-blacklist) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -827,6 +829,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0646-maximum-length-of-pair-chain](https://github.com/Kasa1905/TheDSADiary/tree/master/0646-maximum-length-of-pair-chain) |
 | [0658-find-k-closest-elements](https://github.com/Kasa1905/TheDSADiary/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0692-top-k-frequent-words) |
+| [0710-random-pick-with-blacklist](https://github.com/Kasa1905/TheDSADiary/tree/master/0710-random-pick-with-blacklist) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1134,6 +1137,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0697-degree-of-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/Kasa1905/TheDSADiary/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kasa1905/TheDSADiary/tree/master/0706-design-hashmap) |
+| [0710-random-pick-with-blacklist](https://github.com/Kasa1905/TheDSADiary/tree/master/0710-random-pick-with-blacklist) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
@@ -1401,6 +1405,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0658-find-k-closest-elements](https://github.com/Kasa1905/TheDSADiary/tree/master/0658-find-k-closest-elements) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Kasa1905/TheDSADiary/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0704-binary-search](https://github.com/Kasa1905/TheDSADiary/tree/master/0704-binary-search) |
+| [0710-random-pick-with-blacklist](https://github.com/Kasa1905/TheDSADiary/tree/master/0710-random-pick-with-blacklist) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -2459,6 +2464,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/Kasa1905/TheDSADiary/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0519-random-flip-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0519-random-flip-matrix) |
 | [0528-random-pick-with-weight](https://github.com/Kasa1905/TheDSADiary/tree/master/0528-random-pick-with-weight) |
+| [0710-random-pick-with-blacklist](https://github.com/Kasa1905/TheDSADiary/tree/master/0710-random-pick-with-blacklist) |
 ## Reservoir Sampling
 |  |
 | ------- |
