@@ -347,6 +347,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0720-longest-word-in-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/Kasa1905/TheDSADiary/tree/master/0721-accounts-merge) |
 | [0722-remove-comments](https://github.com/Kasa1905/TheDSADiary/tree/master/0722-remove-comments) |
+| [0724-find-pivot-index](https://github.com/Kasa1905/TheDSADiary/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1720,6 +1721,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0528-random-pick-with-weight](https://github.com/Kasa1905/TheDSADiary/tree/master/0528-random-pick-with-weight) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/Kasa1905/TheDSADiary/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0713-subarray-product-less-than-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/Kasa1905/TheDSADiary/tree/master/0724-find-pivot-index) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
