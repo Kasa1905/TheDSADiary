@@ -346,6 +346,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Kasa1905/TheDSADiary/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0720-longest-word-in-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/Kasa1905/TheDSADiary/tree/master/0721-accounts-merge) |
+| [0722-remove-comments](https://github.com/Kasa1905/TheDSADiary/tree/master/0722-remove-comments) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1319,6 +1320,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0720-longest-word-in-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/Kasa1905/TheDSADiary/tree/master/0721-accounts-merge) |
+| [0722-remove-comments](https://github.com/Kasa1905/TheDSADiary/tree/master/0722-remove-comments) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
