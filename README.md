@@ -1677,6 +1677,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0705-design-hashset](https://github.com/Kasa1905/TheDSADiary/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Kasa1905/TheDSADiary/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/Kasa1905/TheDSADiary/tree/master/0707-design-linked-list) |
+| [0725-split-linked-list-in-parts](https://github.com/Kasa1905/TheDSADiary/tree/master/0725-split-linked-list-in-parts) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Kasa1905/TheDSADiary/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Combinatorics
 |  |
