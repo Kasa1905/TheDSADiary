@@ -669,6 +669,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Kasa1905/TheDSADiary/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Kasa1905/TheDSADiary/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0730-count-different-palindromic-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0730-count-different-palindromic-subsequences) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -1328,6 +1329,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0721-accounts-merge](https://github.com/Kasa1905/TheDSADiary/tree/master/0721-accounts-merge) |
 | [0722-remove-comments](https://github.com/Kasa1905/TheDSADiary/tree/master/0722-remove-comments) |
 | [0726-number-of-atoms](https://github.com/Kasa1905/TheDSADiary/tree/master/0726-number-of-atoms) |
+| [0730-count-different-palindromic-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0730-count-different-palindromic-subsequences) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
