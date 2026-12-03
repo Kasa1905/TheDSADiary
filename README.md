@@ -1172,6 +1172,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0720-longest-word-in-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/Kasa1905/TheDSADiary/tree/master/0721-accounts-merge) |
 | [0726-number-of-atoms](https://github.com/Kasa1905/TheDSADiary/tree/master/0726-number-of-atoms) |
+| [0736-parse-lisp-expression](https://github.com/Kasa1905/TheDSADiary/tree/master/0736-parse-lisp-expression) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1334,6 +1335,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0722-remove-comments](https://github.com/Kasa1905/TheDSADiary/tree/master/0722-remove-comments) |
 | [0726-number-of-atoms](https://github.com/Kasa1905/TheDSADiary/tree/master/0726-number-of-atoms) |
 | [0730-count-different-palindromic-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0730-count-different-palindromic-subsequences) |
+| [0736-parse-lisp-expression](https://github.com/Kasa1905/TheDSADiary/tree/master/0736-parse-lisp-expression) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1610,6 +1612,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0682-baseball-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0682-baseball-game) |
 | [0726-number-of-atoms](https://github.com/Kasa1905/TheDSADiary/tree/master/0726-number-of-atoms) |
 | [0735-asteroid-collision](https://github.com/Kasa1905/TheDSADiary/tree/master/0735-asteroid-collision) |
+| [0736-parse-lisp-expression](https://github.com/Kasa1905/TheDSADiary/tree/master/0736-parse-lisp-expression) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
@@ -1853,6 +1856,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0394-decode-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/Kasa1905/TheDSADiary/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0509-fibonacci-number) |
+| [0736-parse-lisp-expression](https://github.com/Kasa1905/TheDSADiary/tree/master/0736-parse-lisp-expression) |
 ## Enumeration
 |  |
 | ------- |
