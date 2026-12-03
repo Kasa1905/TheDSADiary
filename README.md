@@ -1452,6 +1452,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Kasa1905/TheDSADiary/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0729-my-calendar-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
+| [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1736,6 +1737,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0713-subarray-product-less-than-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Kasa1905/TheDSADiary/tree/master/0724-find-pivot-index) |
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
+| [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -1932,6 +1934,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0715-range-module](https://github.com/Kasa1905/TheDSADiary/tree/master/0715-range-module) |
 | [0729-my-calendar-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
+| [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Kasa1905/TheDSADiary/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kasa1905/TheDSADiary/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -2109,6 +2112,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0715-range-module](https://github.com/Kasa1905/TheDSADiary/tree/master/0715-range-module) |
 | [0729-my-calendar-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
+| [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Kasa1905/TheDSADiary/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Quicksort
@@ -2236,6 +2240,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0715-range-module](https://github.com/Kasa1905/TheDSADiary/tree/master/0715-range-module) |
 | [0729-my-calendar-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
+| [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
