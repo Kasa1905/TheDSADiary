@@ -355,6 +355,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0739-daily-temperatures](https://github.com/Kasa1905/TheDSADiary/tree/master/0739-daily-temperatures) |
 | [0740-delete-and-earn](https://github.com/Kasa1905/TheDSADiary/tree/master/0740-delete-and-earn) |
 | [0741-cherry-pickup](https://github.com/Kasa1905/TheDSADiary/tree/master/0741-cherry-pickup) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1468,6 +1469,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0729-my-calendar-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
