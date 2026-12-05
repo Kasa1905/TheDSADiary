@@ -358,6 +358,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0745-prefix-and-suffix-search](https://github.com/Kasa1905/TheDSADiary/tree/master/0745-prefix-and-suffix-search) |
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
+| [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1187,6 +1188,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0736-parse-lisp-expression](https://github.com/Kasa1905/TheDSADiary/tree/master/0736-parse-lisp-expression) |
 | [0740-delete-and-earn](https://github.com/Kasa1905/TheDSADiary/tree/master/0740-delete-and-earn) |
 | [0745-prefix-and-suffix-search](https://github.com/Kasa1905/TheDSADiary/tree/master/0745-prefix-and-suffix-search) |
+| [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1351,6 +1353,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0730-count-different-palindromic-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0730-count-different-palindromic-subsequences) |
 | [0736-parse-lisp-expression](https://github.com/Kasa1905/TheDSADiary/tree/master/0736-parse-lisp-expression) |
 | [0745-prefix-and-suffix-search](https://github.com/Kasa1905/TheDSADiary/tree/master/0745-prefix-and-suffix-search) |
+| [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -2081,6 +2084,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0733-flood-fill](https://github.com/Kasa1905/TheDSADiary/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Kasa1905/TheDSADiary/tree/master/0743-network-delay-time) |
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
+| [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -2203,6 +2207,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0126-word-ladder-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0126-word-ladder-ii) |
 | [0433-minimum-genetic-mutation](https://github.com/Kasa1905/TheDSADiary/tree/master/0433-minimum-genetic-mutation) |
+| [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
 ## Trie
 |  |
 | ------- |
