@@ -871,6 +871,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0721-accounts-merge](https://github.com/Kasa1905/TheDSADiary/tree/master/0721-accounts-merge) |
 | [0726-number-of-atoms](https://github.com/Kasa1905/TheDSADiary/tree/master/0726-number-of-atoms) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Kasa1905/TheDSADiary/tree/master/0757-set-intersection-size-at-least-two) |
+| [0761-special-binary-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0761-special-binary-string) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1363,6 +1364,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
 | [0753-cracking-the-safe](https://github.com/Kasa1905/TheDSADiary/tree/master/0753-cracking-the-safe) |
 | [0756-pyramid-transition-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0756-pyramid-transition-matrix) |
+| [0761-special-binary-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0761-special-binary-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1824,6 +1826,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0493-reverse-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/0493-reverse-pairs) |
 | [0558-logical-or-of-two-binary-grids-represented-as-quad-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0558-logical-or-of-two-binary-grids-represented-as-quad-trees) |
 | [0654-maximum-binary-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0654-maximum-binary-tree) |
+| [0761-special-binary-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0761-special-binary-string) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Matrix
