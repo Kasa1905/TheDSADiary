@@ -771,6 +771,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0757-set-intersection-size-at-least-two](https://github.com/Kasa1905/TheDSADiary/tree/master/0757-set-intersection-size-at-least-two) |
 | [0763-partition-labels](https://github.com/Kasa1905/TheDSADiary/tree/master/0763-partition-labels) |
 | [0765-couples-holding-hands](https://github.com/Kasa1905/TheDSADiary/tree/master/0765-couples-holding-hands) |
+| [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -879,6 +880,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0726-number-of-atoms](https://github.com/Kasa1905/TheDSADiary/tree/master/0726-number-of-atoms) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Kasa1905/TheDSADiary/tree/master/0757-set-intersection-size-at-least-two) |
 | [0761-special-binary-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0761-special-binary-string) |
+| [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1207,6 +1209,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
 | [0756-pyramid-transition-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0756-pyramid-transition-matrix) |
 | [0763-partition-labels](https://github.com/Kasa1905/TheDSADiary/tree/master/0763-partition-labels) |
+| [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1376,6 +1379,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0756-pyramid-transition-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0756-pyramid-transition-matrix) |
 | [0761-special-binary-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0761-special-binary-string) |
 | [0763-partition-labels](https://github.com/Kasa1905/TheDSADiary/tree/master/0763-partition-labels) |
+| [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1776,6 +1780,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0594-longest-harmonious-subsequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0594-longest-harmonious-subsequence) |
 | [0621-task-scheduler](https://github.com/Kasa1905/TheDSADiary/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0692-top-k-frequent-words) |
+| [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
 | [2029-stone-game-ix](https://github.com/Kasa1905/TheDSADiary/tree/master/2029-stone-game-ix) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Kasa1905/TheDSADiary/tree/master/3312-sorted-gcd-pair-queries) |
@@ -2035,6 +2040,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0692-top-k-frequent-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0692-top-k-frequent-words) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Kasa1905/TheDSADiary/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/Kasa1905/TheDSADiary/tree/master/0743-network-delay-time) |
+| [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Kasa1905/TheDSADiary/tree/master/1882-process-tasks-using-servers) |
