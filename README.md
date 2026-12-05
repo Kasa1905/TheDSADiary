@@ -360,6 +360,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
 | [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Kasa1905/TheDSADiary/tree/master/0757-set-intersection-size-at-least-two) |
+| [0764-largest-plus-sign](https://github.com/Kasa1905/TheDSADiary/tree/master/0764-largest-plus-sign) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -686,6 +687,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0730-count-different-palindromic-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0730-count-different-palindromic-subsequences) |
 | [0740-delete-and-earn](https://github.com/Kasa1905/TheDSADiary/tree/master/0740-delete-and-earn) |
 | [0741-cherry-pickup](https://github.com/Kasa1905/TheDSADiary/tree/master/0741-cherry-pickup) |
+| [0764-largest-plus-sign](https://github.com/Kasa1905/TheDSADiary/tree/master/0764-largest-plus-sign) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
