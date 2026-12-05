@@ -361,6 +361,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Kasa1905/TheDSADiary/tree/master/0757-set-intersection-size-at-least-two) |
 | [0764-largest-plus-sign](https://github.com/Kasa1905/TheDSADiary/tree/master/0764-largest-plus-sign) |
+| [0766-toeplitz-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0766-toeplitz-matrix) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1877,6 +1878,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0733-flood-fill](https://github.com/Kasa1905/TheDSADiary/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Kasa1905/TheDSADiary/tree/master/0741-cherry-pickup) |
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
+| [0766-toeplitz-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0766-toeplitz-matrix) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
