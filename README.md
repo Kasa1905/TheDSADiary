@@ -769,6 +769,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0738-monotone-increasing-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0738-monotone-increasing-digits) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Kasa1905/TheDSADiary/tree/master/0757-set-intersection-size-at-least-two) |
 | [0763-partition-labels](https://github.com/Kasa1905/TheDSADiary/tree/master/0763-partition-labels) |
+| [0765-couples-holding-hands](https://github.com/Kasa1905/TheDSADiary/tree/master/0765-couples-holding-hands) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -804,6 +805,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0685-redundant-connection-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0685-redundant-connection-ii) |
 | [0695-max-area-of-island](https://github.com/Kasa1905/TheDSADiary/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/Kasa1905/TheDSADiary/tree/master/0721-accounts-merge) |
+| [0765-couples-holding-hands](https://github.com/Kasa1905/TheDSADiary/tree/master/0765-couples-holding-hands) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1094,6 +1096,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0743-network-delay-time](https://github.com/Kasa1905/TheDSADiary/tree/master/0743-network-delay-time) |
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
 | [0753-cracking-the-safe](https://github.com/Kasa1905/TheDSADiary/tree/master/0753-cracking-the-safe) |
+| [0765-couples-holding-hands](https://github.com/Kasa1905/TheDSADiary/tree/master/0765-couples-holding-hands) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -2107,6 +2110,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0743-network-delay-time](https://github.com/Kasa1905/TheDSADiary/tree/master/0743-network-delay-time) |
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
 | [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
+| [0765-couples-holding-hands](https://github.com/Kasa1905/TheDSADiary/tree/master/0765-couples-holding-hands) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -2129,6 +2133,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0685-redundant-connection-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/Kasa1905/TheDSADiary/tree/master/0743-network-delay-time) |
 | [0753-cracking-the-safe](https://github.com/Kasa1905/TheDSADiary/tree/master/0753-cracking-the-safe) |
+| [0765-couples-holding-hands](https://github.com/Kasa1905/TheDSADiary/tree/master/0765-couples-holding-hands) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/2076-process-restricted-friend-requests) |
 | [3310-remove-methods-from-project](https://github.com/Kasa1905/TheDSADiary/tree/master/3310-remove-methods-from-project) |
