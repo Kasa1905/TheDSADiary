@@ -1082,6 +1082,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0733-flood-fill](https://github.com/Kasa1905/TheDSADiary/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Kasa1905/TheDSADiary/tree/master/0743-network-delay-time) |
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
+| [0753-cracking-the-safe](https://github.com/Kasa1905/TheDSADiary/tree/master/0753-cracking-the-safe) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1354,6 +1355,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0736-parse-lisp-expression](https://github.com/Kasa1905/TheDSADiary/tree/master/0736-parse-lisp-expression) |
 | [0745-prefix-and-suffix-search](https://github.com/Kasa1905/TheDSADiary/tree/master/0745-prefix-and-suffix-search) |
 | [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
+| [0753-cracking-the-safe](https://github.com/Kasa1905/TheDSADiary/tree/master/0753-cracking-the-safe) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -2106,6 +2108,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0684-redundant-connection](https://github.com/Kasa1905/TheDSADiary/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/Kasa1905/TheDSADiary/tree/master/0743-network-delay-time) |
+| [0753-cracking-the-safe](https://github.com/Kasa1905/TheDSADiary/tree/master/0753-cracking-the-safe) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/2076-process-restricted-friend-requests) |
 | [3310-remove-methods-from-project](https://github.com/Kasa1905/TheDSADiary/tree/master/3310-remove-methods-from-project) |
@@ -2550,10 +2553,12 @@ Each problem folder typically includes the accepted Java solution, problem notes
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/Kasa1905/TheDSADiary/tree/master/0332-reconstruct-itinerary) |
+| [0753-cracking-the-safe](https://github.com/Kasa1905/TheDSADiary/tree/master/0753-cracking-the-safe) |
 ## Eulerian Path
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/Kasa1905/TheDSADiary/tree/master/0332-reconstruct-itinerary) |
+| [0753-cracking-the-safe](https://github.com/Kasa1905/TheDSADiary/tree/master/0753-cracking-the-safe) |
 ## Semi-Eulerian Graph
 |  |
 | ------- |
@@ -2674,4 +2679,8 @@ Each problem folder typically includes the accepted Java solution, problem notes
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Kasa1905/TheDSADiary/tree/master/0743-network-delay-time) |
+## Eulerian Graph
+|  |
+| ------- |
+| [0753-cracking-the-safe](https://github.com/Kasa1905/TheDSADiary/tree/master/0753-cracking-the-safe) |
 <!---LeetCode Topics End-->
