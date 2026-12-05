@@ -539,6 +539,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0710-random-pick-with-blacklist](https://github.com/Kasa1905/TheDSADiary/tree/master/0710-random-pick-with-blacklist) |
 | [0728-self-dividing-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/0728-self-dividing-numbers) |
 | [0738-monotone-increasing-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0738-monotone-increasing-digits) |
+| [0754-reach-a-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0754-reach-a-number) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -1481,6 +1482,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0754-reach-a-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0754-reach-a-number) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
