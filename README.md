@@ -553,6 +553,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
 | [0775-global-and-local-inversions](https://github.com/Kasa1905/TheDSADiary/tree/master/0775-global-and-local-inversions) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Kasa1905/TheDSADiary/tree/master/0779-k-th-symbol-in-grammar) |
+| [0780-reaching-points](https://github.com/Kasa1905/TheDSADiary/tree/master/0780-reaching-points) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -2400,6 +2401,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0149-max-points-on-a-line](https://github.com/Kasa1905/TheDSADiary/tree/master/0149-max-points-on-a-line) |
 | [0365-water-and-jug-problem](https://github.com/Kasa1905/TheDSADiary/tree/master/0365-water-and-jug-problem) |
 | [0592-fraction-addition-and-subtraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0592-fraction-addition-and-subtraction) |
+| [0780-reaching-points](https://github.com/Kasa1905/TheDSADiary/tree/master/0780-reaching-points) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
@@ -2407,6 +2409,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0149-max-points-on-a-line](https://github.com/Kasa1905/TheDSADiary/tree/master/0149-max-points-on-a-line) |
 | [0365-water-and-jug-problem](https://github.com/Kasa1905/TheDSADiary/tree/master/0365-water-and-jug-problem) |
 | [0592-fraction-addition-and-subtraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0592-fraction-addition-and-subtraction) |
+| [0780-reaching-points](https://github.com/Kasa1905/TheDSADiary/tree/master/0780-reaching-points) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 ## Bucket Sort
 |  |
