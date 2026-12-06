@@ -552,6 +552,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Kasa1905/TheDSADiary/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
 | [0775-global-and-local-inversions](https://github.com/Kasa1905/TheDSADiary/tree/master/0775-global-and-local-inversions) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Kasa1905/TheDSADiary/tree/master/0779-k-th-symbol-in-grammar) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -957,6 +958,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0756-pyramid-transition-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0756-pyramid-transition-matrix) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Kasa1905/TheDSADiary/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Kasa1905/TheDSADiary/tree/master/0779-k-th-symbol-in-grammar) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [2846-minimum-edge-weight-equilibrium-queries-in-a-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/2846-minimum-edge-weight-equilibrium-queries-in-a-tree) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kasa1905/TheDSADiary/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -1950,6 +1952,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0509-fibonacci-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0509-fibonacci-number) |
 | [0736-parse-lisp-expression](https://github.com/Kasa1905/TheDSADiary/tree/master/0736-parse-lisp-expression) |
 | [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Kasa1905/TheDSADiary/tree/master/0779-k-th-symbol-in-grammar) |
 ## Enumeration
 |  |
 | ------- |
