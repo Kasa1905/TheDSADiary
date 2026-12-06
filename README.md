@@ -559,6 +559,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0780-reaching-points](https://github.com/Kasa1905/TheDSADiary/tree/master/0780-reaching-points) |
 | [0781-rabbits-in-forest](https://github.com/Kasa1905/TheDSADiary/tree/master/0781-rabbits-in-forest) |
 | [0782-transform-to-chessboard](https://github.com/Kasa1905/TheDSADiary/tree/master/0782-transform-to-chessboard) |
+| [0788-rotated-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -706,6 +707,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0764-largest-plus-sign](https://github.com/Kasa1905/TheDSADiary/tree/master/0764-largest-plus-sign) |
 | [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0788-rotated-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
