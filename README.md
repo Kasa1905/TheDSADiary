@@ -547,6 +547,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0738-monotone-increasing-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0738-monotone-increasing-digits) |
 | [0754-reach-a-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0754-reach-a-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Kasa1905/TheDSADiary/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -1218,6 +1219,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0756-pyramid-transition-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0756-pyramid-transition-matrix) |
 | [0763-partition-labels](https://github.com/Kasa1905/TheDSADiary/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
+| [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1388,6 +1390,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0761-special-binary-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0761-special-binary-string) |
 | [0763-partition-labels](https://github.com/Kasa1905/TheDSADiary/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
+| [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1675,6 +1678,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0739-daily-temperatures](https://github.com/Kasa1905/TheDSADiary/tree/master/0739-daily-temperatures) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0769-max-chunks-to-make-sorted) |
+| [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
@@ -1930,6 +1934,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0486-predict-the-winner](https://github.com/Kasa1905/TheDSADiary/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0509-fibonacci-number) |
 | [0736-parse-lisp-expression](https://github.com/Kasa1905/TheDSADiary/tree/master/0736-parse-lisp-expression) |
+| [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
 ## Enumeration
 |  |
 | ------- |
