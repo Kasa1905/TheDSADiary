@@ -364,6 +364,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0766-toeplitz-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0766-toeplitz-matrix) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0769-max-chunks-to-make-sorted) |
+| [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -693,6 +694,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0740-delete-and-earn](https://github.com/Kasa1905/TheDSADiary/tree/master/0740-delete-and-earn) |
 | [0741-cherry-pickup](https://github.com/Kasa1905/TheDSADiary/tree/master/0741-cherry-pickup) |
 | [0764-largest-plus-sign](https://github.com/Kasa1905/TheDSADiary/tree/master/0764-largest-plus-sign) |
+| [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -1569,6 +1571,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0691-stickers-to-spell-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0691-stickers-to-spell-word) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0756-pyramid-transition-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0756-pyramid-transition-matrix) |
+| [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Two Pointers
@@ -1902,6 +1905,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0741-cherry-pickup](https://github.com/Kasa1905/TheDSADiary/tree/master/0741-cherry-pickup) |
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
 | [0766-toeplitz-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0766-toeplitz-matrix) |
+| [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
@@ -2138,6 +2142,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
 | [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
 | [0765-couples-holding-hands](https://github.com/Kasa1905/TheDSADiary/tree/master/0765-couples-holding-hands) |
+| [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -2264,6 +2269,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0126-word-ladder-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0126-word-ladder-ii) |
 | [0433-minimum-genetic-mutation](https://github.com/Kasa1905/TheDSADiary/tree/master/0433-minimum-genetic-mutation) |
 | [0752-open-the-lock](https://github.com/Kasa1905/TheDSADiary/tree/master/0752-open-the-lock) |
+| [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 ## Trie
 |  |
 | ------- |
@@ -2297,6 +2303,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0638-shopping-offers](https://github.com/Kasa1905/TheDSADiary/tree/master/0638-shopping-offers) |
 | [0691-stickers-to-spell-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0691-stickers-to-spell-word) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Brute-Force Search
 |  |
@@ -2740,4 +2747,12 @@ Each problem folder typically includes the accepted Java solution, problem notes
 |  |
 | ------- |
 | [0753-cracking-the-safe](https://github.com/Kasa1905/TheDSADiary/tree/master/0753-cracking-the-safe) |
+## Heuristic Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
+## A* Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 <!---LeetCode Topics End-->
