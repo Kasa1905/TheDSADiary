@@ -369,6 +369,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0778-swim-in-rising-water](https://github.com/Kasa1905/TheDSADiary/tree/master/0778-swim-in-rising-water) |
 | [0781-rabbits-in-forest](https://github.com/Kasa1905/TheDSADiary/tree/master/0781-rabbits-in-forest) |
 | [0782-transform-to-chessboard](https://github.com/Kasa1905/TheDSADiary/tree/master/0782-transform-to-chessboard) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -903,6 +904,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0769-max-chunks-to-make-sorted) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1544,6 +1546,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0754-reach-a-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0754-reach-a-number) |
 | [0778-swim-in-rising-water](https://github.com/Kasa1905/TheDSADiary/tree/master/0778-swim-in-rising-water) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1656,6 +1659,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Kasa1905/TheDSADiary/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0763-partition-labels](https://github.com/Kasa1905/TheDSADiary/tree/master/0763-partition-labels) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0777-swap-adjacent-in-lr-string) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0786-k-th-smallest-prime-fraction) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kasa1905/TheDSADiary/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -2094,6 +2098,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0743-network-delay-time](https://github.com/Kasa1905/TheDSADiary/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
 | [0778-swim-in-rising-water](https://github.com/Kasa1905/TheDSADiary/tree/master/0778-swim-in-rising-water) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0786-k-th-smallest-prime-fraction) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Kasa1905/TheDSADiary/tree/master/1882-process-tasks-using-servers) |
