@@ -710,6 +710,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0788-rotated-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0788-rotated-digits) |
+| [0790-domino-and-tromino-tiling](https://github.com/Kasa1905/TheDSADiary/tree/master/0790-domino-and-tromino-tiling) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
