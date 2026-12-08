@@ -1146,6 +1146,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/Kasa1905/TheDSADiary/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0797-all-paths-from-source-to-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0797-all-paths-from-source-to-target) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1620,6 +1621,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0756-pyramid-transition-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0756-pyramid-transition-matrix) |
 | [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [0784-letter-case-permutation](https://github.com/Kasa1905/TheDSADiary/tree/master/0784-letter-case-permutation) |
+| [0797-all-paths-from-source-to-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0797-all-paths-from-source-to-target) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Two Pointers
@@ -2206,6 +2208,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/Kasa1905/TheDSADiary/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0797-all-paths-from-source-to-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0797-all-paths-from-source-to-target) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -2231,6 +2234,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0765-couples-holding-hands](https://github.com/Kasa1905/TheDSADiary/tree/master/0765-couples-holding-hands) |
 | [0785-is-graph-bipartite](https://github.com/Kasa1905/TheDSADiary/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0797-all-paths-from-source-to-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0797-all-paths-from-source-to-target) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/2097-valid-arrangement-of-pairs) |
@@ -2547,6 +2551,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0207-course-schedule](https://github.com/Kasa1905/TheDSADiary/tree/master/0207-course-schedule) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0797-all-paths-from-source-to-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0797-all-paths-from-source-to-target) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## String Matching
 |  |
