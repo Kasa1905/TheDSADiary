@@ -563,6 +563,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0782-transform-to-chessboard](https://github.com/Kasa1905/TheDSADiary/tree/master/0782-transform-to-chessboard) |
 | [0788-rotated-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0788-rotated-digits) |
 | [0789-escape-the-ghosts](https://github.com/Kasa1905/TheDSADiary/tree/master/0789-escape-the-ghosts) |
+| [0793-preimage-size-of-factorial-zeroes-function](https://github.com/Kasa1905/TheDSADiary/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -1563,6 +1564,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0778-swim-in-rising-water](https://github.com/Kasa1905/TheDSADiary/tree/master/0778-swim-in-rising-water) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0792-number-of-matching-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0792-number-of-matching-subsequences) |
+| [0793-preimage-size-of-factorial-zeroes-function](https://github.com/Kasa1905/TheDSADiary/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
