@@ -1436,6 +1436,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0777-swap-adjacent-in-lr-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0784-letter-case-permutation](https://github.com/Kasa1905/TheDSADiary/tree/master/0784-letter-case-permutation) |
 | [0792-number-of-matching-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0792-number-of-matching-subsequences) |
+| [0796-rotate-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0796-rotate-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -2554,6 +2555,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0459-repeated-substring-pattern](https://github.com/Kasa1905/TheDSADiary/tree/master/0459-repeated-substring-pattern) |
 | [0572-subtree-of-another-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0572-subtree-of-another-tree) |
 | [0686-repeated-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0686-repeated-string-match) |
+| [0796-rotate-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0796-rotate-string) |
 ## Manacher
 |  |
 | ------- |
