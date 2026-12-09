@@ -377,6 +377,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0798-smallest-rotation-with-highest-score](https://github.com/Kasa1905/TheDSADiary/tree/master/0798-smallest-rotation-with-highest-score) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Kasa1905/TheDSADiary/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0803-bricks-falling-when-hit](https://github.com/Kasa1905/TheDSADiary/tree/master/0803-bricks-falling-when-hit) |
+| [0804-unique-morse-code-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0804-unique-morse-code-words) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1269,6 +1270,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0771-jewels-and-stones](https://github.com/Kasa1905/TheDSADiary/tree/master/0771-jewels-and-stones) |
 | [0781-rabbits-in-forest](https://github.com/Kasa1905/TheDSADiary/tree/master/0781-rabbits-in-forest) |
 | [0792-number-of-matching-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0792-number-of-matching-subsequences) |
+| [0804-unique-morse-code-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0804-unique-morse-code-words) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1446,6 +1448,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0784-letter-case-permutation](https://github.com/Kasa1905/TheDSADiary/tree/master/0784-letter-case-permutation) |
 | [0792-number-of-matching-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0792-number-of-matching-subsequences) |
 | [0796-rotate-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0796-rotate-string) |
+| [0804-unique-morse-code-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0804-unique-morse-code-words) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
