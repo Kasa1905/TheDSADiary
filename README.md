@@ -375,6 +375,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0794-valid-tic-tac-toe-state](https://github.com/Kasa1905/TheDSADiary/tree/master/0794-valid-tic-tac-toe-state) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Kasa1905/TheDSADiary/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0798-smallest-rotation-with-highest-score](https://github.com/Kasa1905/TheDSADiary/tree/master/0798-smallest-rotation-with-highest-score) |
+| [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Kasa1905/TheDSADiary/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -719,6 +720,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0790-domino-and-tromino-tiling](https://github.com/Kasa1905/TheDSADiary/tree/master/0790-domino-and-tromino-tiling) |
 | [0792-number-of-matching-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0792-number-of-matching-subsequences) |
 | [0799-champagne-tower](https://github.com/Kasa1905/TheDSADiary/tree/master/0799-champagne-tower) |
+| [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Kasa1905/TheDSADiary/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
