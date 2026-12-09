@@ -376,6 +376,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Kasa1905/TheDSADiary/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0798-smallest-rotation-with-highest-score](https://github.com/Kasa1905/TheDSADiary/tree/master/0798-smallest-rotation-with-highest-score) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Kasa1905/TheDSADiary/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
+| [0803-bricks-falling-when-hit](https://github.com/Kasa1905/TheDSADiary/tree/master/0803-bricks-falling-when-hit) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -847,6 +848,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0765-couples-holding-hands](https://github.com/Kasa1905/TheDSADiary/tree/master/0765-couples-holding-hands) |
 | [0778-swim-in-rising-water](https://github.com/Kasa1905/TheDSADiary/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Kasa1905/TheDSADiary/tree/master/0785-is-graph-bipartite) |
+| [0803-bricks-falling-when-hit](https://github.com/Kasa1905/TheDSADiary/tree/master/0803-bricks-falling-when-hit) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1970,6 +1972,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0778-swim-in-rising-water](https://github.com/Kasa1905/TheDSADiary/tree/master/0778-swim-in-rising-water) |
 | [0782-transform-to-chessboard](https://github.com/Kasa1905/TheDSADiary/tree/master/0782-transform-to-chessboard) |
 | [0794-valid-tic-tac-toe-state](https://github.com/Kasa1905/TheDSADiary/tree/master/0794-valid-tic-tac-toe-state) |
+| [0803-bricks-falling-when-hit](https://github.com/Kasa1905/TheDSADiary/tree/master/0803-bricks-falling-when-hit) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
