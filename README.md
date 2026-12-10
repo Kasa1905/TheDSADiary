@@ -381,6 +381,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0805-split-array-with-same-average](https://github.com/Kasa1905/TheDSADiary/tree/master/0805-split-array-with-same-average) |
 | [0806-number-of-lines-to-write-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0806-number-of-lines-to-write-string) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Kasa1905/TheDSADiary/tree/master/0807-max-increase-to-keep-city-skyline) |
+| [0809-expressive-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0809-expressive-words) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1462,6 +1463,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0796-rotate-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0806-number-of-lines-to-write-string) |
+| [0809-expressive-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0809-expressive-words) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1709,6 +1711,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0777-swap-adjacent-in-lr-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Kasa1905/TheDSADiary/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
+| [0809-expressive-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0809-expressive-words) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kasa1905/TheDSADiary/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
