@@ -382,6 +382,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0806-number-of-lines-to-write-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0806-number-of-lines-to-write-string) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Kasa1905/TheDSADiary/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0809-expressive-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0809-expressive-words) |
+| [0810-chalkboard-xor-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0810-chalkboard-xor-game) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -578,6 +579,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/Kasa1905/TheDSADiary/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [0805-split-array-with-same-average](https://github.com/Kasa1905/TheDSADiary/tree/master/0805-split-array-with-same-average) |
 | [0808-soup-servings](https://github.com/Kasa1905/TheDSADiary/tree/master/0808-soup-servings) |
+| [0810-chalkboard-xor-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0810-chalkboard-xor-game) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -1003,6 +1005,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0782-transform-to-chessboard](https://github.com/Kasa1905/TheDSADiary/tree/master/0782-transform-to-chessboard) |
 | [0784-letter-case-permutation](https://github.com/Kasa1905/TheDSADiary/tree/master/0784-letter-case-permutation) |
 | [0805-split-array-with-same-average](https://github.com/Kasa1905/TheDSADiary/tree/master/0805-split-array-with-same-average) |
+| [0810-chalkboard-xor-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0810-chalkboard-xor-game) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [2846-minimum-edge-weight-equilibrium-queries-in-a-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/2846-minimum-edge-weight-equilibrium-queries-in-a-tree) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kasa1905/TheDSADiary/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -2171,6 +2174,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0375-guess-number-higher-or-lower-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0464-can-i-win](https://github.com/Kasa1905/TheDSADiary/tree/master/0464-can-i-win) |
 | [0486-predict-the-winner](https://github.com/Kasa1905/TheDSADiary/tree/master/0486-predict-the-winner) |
+| [0810-chalkboard-xor-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0810-chalkboard-xor-game) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1406-stone-game-iii) |
@@ -2285,6 +2289,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 ## Zero-Sum Game
 |  |
 | ------- |
+| [0810-chalkboard-xor-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0810-chalkboard-xor-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/Kasa1905/TheDSADiary/tree/master/1872-stone-game-viii) |
@@ -2694,10 +2699,12 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0292-nim-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Kasa1905/TheDSADiary/tree/master/0319-bulb-switcher) |
+| [0810-chalkboard-xor-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0810-chalkboard-xor-game) |
 ## Impartial Game
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0292-nim-game) |
+| [0810-chalkboard-xor-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0810-chalkboard-xor-game) |
 ## Data Stream
 |  |
 | ------- |
