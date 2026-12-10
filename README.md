@@ -576,6 +576,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0789-escape-the-ghosts](https://github.com/Kasa1905/TheDSADiary/tree/master/0789-escape-the-ghosts) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/Kasa1905/TheDSADiary/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [0805-split-array-with-same-average](https://github.com/Kasa1905/TheDSADiary/tree/master/0805-split-array-with-same-average) |
+| [0808-soup-servings](https://github.com/Kasa1905/TheDSADiary/tree/master/0808-soup-servings) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -729,6 +730,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0799-champagne-tower](https://github.com/Kasa1905/TheDSADiary/tree/master/0799-champagne-tower) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/Kasa1905/TheDSADiary/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0805-split-array-with-same-average](https://github.com/Kasa1905/TheDSADiary/tree/master/0805-split-array-with-same-average) |
+| [0808-soup-servings](https://github.com/Kasa1905/TheDSADiary/tree/master/0808-soup-servings) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -2812,6 +2814,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/Kasa1905/TheDSADiary/tree/master/0470-implement-rand10-using-rand7) |
+| [0808-soup-servings](https://github.com/Kasa1905/TheDSADiary/tree/master/0808-soup-servings) |
 ## Longest Common Subsequence
 |  |
 | ------- |
