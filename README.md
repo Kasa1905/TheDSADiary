@@ -383,6 +383,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Kasa1905/TheDSADiary/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0809-expressive-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0809-expressive-words) |
 | [0810-chalkboard-xor-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0810-chalkboard-xor-game) |
+| [0811-subdomain-visit-count](https://github.com/Kasa1905/TheDSADiary/tree/master/0811-subdomain-visit-count) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1286,6 +1287,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0792-number-of-matching-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0792-number-of-matching-subsequences) |
 | [0804-unique-morse-code-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0804-unique-morse-code-words) |
 | [0805-split-array-with-same-average](https://github.com/Kasa1905/TheDSADiary/tree/master/0805-split-array-with-same-average) |
+| [0811-subdomain-visit-count](https://github.com/Kasa1905/TheDSADiary/tree/master/0811-subdomain-visit-count) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1467,6 +1469,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0804-unique-morse-code-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0806-number-of-lines-to-write-string) |
 | [0809-expressive-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0809-expressive-words) |
+| [0811-subdomain-visit-count](https://github.com/Kasa1905/TheDSADiary/tree/master/0811-subdomain-visit-count) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1887,6 +1890,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0621-task-scheduler](https://github.com/Kasa1905/TheDSADiary/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
+| [0811-subdomain-visit-count](https://github.com/Kasa1905/TheDSADiary/tree/master/0811-subdomain-visit-count) |
 | [2029-stone-game-ix](https://github.com/Kasa1905/TheDSADiary/tree/master/2029-stone-game-ix) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Kasa1905/TheDSADiary/tree/master/3312-sorted-gcd-pair-queries) |
