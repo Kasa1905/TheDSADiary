@@ -390,6 +390,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0817-linked-list-components](https://github.com/Kasa1905/TheDSADiary/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0819-most-common-word) |
 | [0820-short-encoding-of-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0820-short-encoding-of-words) |
+| [0821-shortest-distance-to-a-character](https://github.com/Kasa1905/TheDSADiary/tree/master/0821-shortest-distance-to-a-character) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1488,6 +1489,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0816-ambiguous-coordinates](https://github.com/Kasa1905/TheDSADiary/tree/master/0816-ambiguous-coordinates) |
 | [0819-most-common-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0819-most-common-word) |
 | [0820-short-encoding-of-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0820-short-encoding-of-words) |
+| [0821-shortest-distance-to-a-character](https://github.com/Kasa1905/TheDSADiary/tree/master/0821-shortest-distance-to-a-character) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1738,6 +1740,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0786-k-th-smallest-prime-fraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Kasa1905/TheDSADiary/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0809-expressive-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0809-expressive-words) |
+| [0821-shortest-distance-to-a-character](https://github.com/Kasa1905/TheDSADiary/tree/master/0821-shortest-distance-to-a-character) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kasa1905/TheDSADiary/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
