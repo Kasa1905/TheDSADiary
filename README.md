@@ -386,6 +386,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0811-subdomain-visit-count](https://github.com/Kasa1905/TheDSADiary/tree/master/0811-subdomain-visit-count) |
 | [0812-largest-triangle-area](https://github.com/Kasa1905/TheDSADiary/tree/master/0812-largest-triangle-area) |
 | [0813-largest-sum-of-averages](https://github.com/Kasa1905/TheDSADiary/tree/master/0813-largest-sum-of-averages) |
+| [0815-bus-routes](https://github.com/Kasa1905/TheDSADiary/tree/master/0815-bus-routes) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1294,6 +1295,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0804-unique-morse-code-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0804-unique-morse-code-words) |
 | [0805-split-array-with-same-average](https://github.com/Kasa1905/TheDSADiary/tree/master/0805-split-array-with-same-average) |
 | [0811-subdomain-visit-count](https://github.com/Kasa1905/TheDSADiary/tree/master/0811-subdomain-visit-count) |
+| [0815-bus-routes](https://github.com/Kasa1905/TheDSADiary/tree/master/0815-bus-routes) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -2259,6 +2261,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0785-is-graph-bipartite](https://github.com/Kasa1905/TheDSADiary/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0797-all-paths-from-source-to-target) |
+| [0815-bus-routes](https://github.com/Kasa1905/TheDSADiary/tree/master/0815-bus-routes) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
