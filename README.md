@@ -741,6 +741,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0805-split-array-with-same-average](https://github.com/Kasa1905/TheDSADiary/tree/master/0805-split-array-with-same-average) |
 | [0808-soup-servings](https://github.com/Kasa1905/TheDSADiary/tree/master/0808-soup-servings) |
 | [0813-largest-sum-of-averages](https://github.com/Kasa1905/TheDSADiary/tree/master/0813-largest-sum-of-averages) |
+| [0818-race-car](https://github.com/Kasa1905/TheDSADiary/tree/master/0818-race-car) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -2896,10 +2897,12 @@ Each problem folder typically includes the accepted Java solution, problem notes
 |  |
 | ------- |
 | [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
+| [0818-race-car](https://github.com/Kasa1905/TheDSADiary/tree/master/0818-race-car) |
 ## A* Search
 |  |
 | ------- |
 | [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
+| [0818-race-car](https://github.com/Kasa1905/TheDSADiary/tree/master/0818-race-car) |
 ## Graph Coloring
 |  |
 | ------- |
