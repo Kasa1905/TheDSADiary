@@ -1496,6 +1496,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0819-most-common-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0819-most-common-word) |
 | [0820-short-encoding-of-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0820-short-encoding-of-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/Kasa1905/TheDSADiary/tree/master/0821-shortest-distance-to-a-character) |
+| [0824-goat-latin](https://github.com/Kasa1905/TheDSADiary/tree/master/0824-goat-latin) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
