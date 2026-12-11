@@ -391,6 +391,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0819-most-common-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0819-most-common-word) |
 | [0820-short-encoding-of-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0820-short-encoding-of-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/Kasa1905/TheDSADiary/tree/master/0821-shortest-distance-to-a-character) |
+| [0822-card-flipping-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0822-card-flipping-game) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1304,6 +1305,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0817-linked-list-components](https://github.com/Kasa1905/TheDSADiary/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0819-most-common-word) |
 | [0820-short-encoding-of-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0820-short-encoding-of-words) |
+| [0822-card-flipping-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0822-card-flipping-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
