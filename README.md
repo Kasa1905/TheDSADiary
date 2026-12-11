@@ -387,6 +387,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0812-largest-triangle-area](https://github.com/Kasa1905/TheDSADiary/tree/master/0812-largest-triangle-area) |
 | [0813-largest-sum-of-averages](https://github.com/Kasa1905/TheDSADiary/tree/master/0813-largest-sum-of-averages) |
 | [0815-bus-routes](https://github.com/Kasa1905/TheDSADiary/tree/master/0815-bus-routes) |
+| [0817-linked-list-components](https://github.com/Kasa1905/TheDSADiary/tree/master/0817-linked-list-components) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -1296,6 +1297,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0805-split-array-with-same-average](https://github.com/Kasa1905/TheDSADiary/tree/master/0805-split-array-with-same-average) |
 | [0811-subdomain-visit-count](https://github.com/Kasa1905/TheDSADiary/tree/master/0811-subdomain-visit-count) |
 | [0815-bus-routes](https://github.com/Kasa1905/TheDSADiary/tree/master/0815-bus-routes) |
+| [0817-linked-list-components](https://github.com/Kasa1905/TheDSADiary/tree/master/0817-linked-list-components) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1876,6 +1878,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0706-design-hashmap](https://github.com/Kasa1905/TheDSADiary/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/Kasa1905/TheDSADiary/tree/master/0707-design-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/Kasa1905/TheDSADiary/tree/master/0725-split-linked-list-in-parts) |
+| [0817-linked-list-components](https://github.com/Kasa1905/TheDSADiary/tree/master/0817-linked-list-components) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Kasa1905/TheDSADiary/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Combinatorics
 |  |
