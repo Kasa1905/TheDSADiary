@@ -594,6 +594,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0808-soup-servings](https://github.com/Kasa1905/TheDSADiary/tree/master/0808-soup-servings) |
 | [0810-chalkboard-xor-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0810-chalkboard-xor-game) |
 | [0812-largest-triangle-area](https://github.com/Kasa1905/TheDSADiary/tree/master/0812-largest-triangle-area) |
+| [0829-consecutive-numbers-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0829-consecutive-numbers-sum) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -2093,6 +2094,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0204-count-primes](https://github.com/Kasa1905/TheDSADiary/tree/master/0204-count-primes) |
 | [0479-largest-palindrome-product](https://github.com/Kasa1905/TheDSADiary/tree/master/0479-largest-palindrome-product) |
 | [0816-ambiguous-coordinates](https://github.com/Kasa1905/TheDSADiary/tree/master/0816-ambiguous-coordinates) |
+| [0829-consecutive-numbers-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0829-consecutive-numbers-sum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kasa1905/TheDSADiary/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kasa1905/TheDSADiary/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Kasa1905/TheDSADiary/tree/master/3411-maximum-subarray-with-equal-products) |
