@@ -1478,6 +1478,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0806-number-of-lines-to-write-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0806-number-of-lines-to-write-string) |
 | [0809-expressive-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0809-expressive-words) |
 | [0811-subdomain-visit-count](https://github.com/Kasa1905/TheDSADiary/tree/master/0811-subdomain-visit-count) |
+| [0816-ambiguous-coordinates](https://github.com/Kasa1905/TheDSADiary/tree/master/0816-ambiguous-coordinates) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1664,6 +1665,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [0784-letter-case-permutation](https://github.com/Kasa1905/TheDSADiary/tree/master/0784-letter-case-permutation) |
 | [0797-all-paths-from-source-to-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0797-all-paths-from-source-to-target) |
+| [0816-ambiguous-coordinates](https://github.com/Kasa1905/TheDSADiary/tree/master/0816-ambiguous-coordinates) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Two Pointers
@@ -2053,6 +2055,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0204-count-primes](https://github.com/Kasa1905/TheDSADiary/tree/master/0204-count-primes) |
 | [0479-largest-palindrome-product](https://github.com/Kasa1905/TheDSADiary/tree/master/0479-largest-palindrome-product) |
+| [0816-ambiguous-coordinates](https://github.com/Kasa1905/TheDSADiary/tree/master/0816-ambiguous-coordinates) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kasa1905/TheDSADiary/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kasa1905/TheDSADiary/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Kasa1905/TheDSADiary/tree/master/3411-maximum-subarray-with-equal-products) |
