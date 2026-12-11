@@ -392,6 +392,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0820-short-encoding-of-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0820-short-encoding-of-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/Kasa1905/TheDSADiary/tree/master/0821-shortest-distance-to-a-character) |
 | [0822-card-flipping-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0822-card-flipping-game) |
+| [0823-binary-trees-with-factors](https://github.com/Kasa1905/TheDSADiary/tree/master/0823-binary-trees-with-factors) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
@@ -746,6 +747,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0808-soup-servings](https://github.com/Kasa1905/TheDSADiary/tree/master/0808-soup-servings) |
 | [0813-largest-sum-of-averages](https://github.com/Kasa1905/TheDSADiary/tree/master/0813-largest-sum-of-averages) |
 | [0818-race-car](https://github.com/Kasa1905/TheDSADiary/tree/master/0818-race-car) |
+| [0823-binary-trees-with-factors](https://github.com/Kasa1905/TheDSADiary/tree/master/0823-binary-trees-with-factors) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -951,6 +953,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0769-max-chunks-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0769-max-chunks-to-make-sorted) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0792-number-of-matching-subsequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0792-number-of-matching-subsequences) |
+| [0823-binary-trees-with-factors](https://github.com/Kasa1905/TheDSADiary/tree/master/0823-binary-trees-with-factors) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1306,6 +1309,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0819-most-common-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0819-most-common-word) |
 | [0820-short-encoding-of-words](https://github.com/Kasa1905/TheDSADiary/tree/master/0820-short-encoding-of-words) |
 | [0822-card-flipping-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0822-card-flipping-game) |
+| [0823-binary-trees-with-factors](https://github.com/Kasa1905/TheDSADiary/tree/master/0823-binary-trees-with-factors) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
