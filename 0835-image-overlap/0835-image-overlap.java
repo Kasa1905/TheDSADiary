@@ -1,23 +1,30 @@
 class Solution {
-    public int largestOverlap(int[][] img1, int[][] img2) {
-        int maxOverlap=0;
-        int sideLength=img1.length;
-        int maxMove=sideLength-1;
-        for(int i=-maxMove;i<=maxMove;i++){
-            for(int j=-maxMove;j<=maxMove;j++){
-                int overlap=0;
-                int rowStart=Math.max(0,i),rowEnd=Math.min(sideLength,sideLength+i);
-                int columnStart=Math.max(0,j),columnEnd=Math.min(sideLength,sideLength+j);
-                for(int row=rowStart;row<rowEnd;row++){
-                    for(int column=columnStart;column<columnEnd;column++){
-                        if(img1[row][column]==1 && img2[row-i][column-j]==1){
-                            overlap++;
-                        }
-                    }
-                }
-                maxOverlap=Math.max(maxOverlap,overlap);
+    protected int shiftAndCount(int xShift, int yShift, int[][] M, int[][] R) {
+        int leftShiftCount = 0, rightShiftCount = 0;
+        int rRow = 0;
+        for (int mRow = yShift; mRow < M.length; ++mRow) {
+            int rCol = 0;
+            for (int mCol = xShift; mCol < M.length; ++mCol) {
+                if (M[mRow][mCol] == 1 && M[mRow][mCol] == R[rRow][rCol])
+                    leftShiftCount += 1;
+                if (M[mRow][rCol] == 1 && M[mRow][rCol] == R[rRow][mCol])
+                    rightShiftCount += 1;
+                rCol += 1;
             }
+            rRow += 1;
         }
-        return maxOverlap;
+        return Math.max(leftShiftCount, rightShiftCount);
+    }
+
+    public int largestOverlap(int[][] A, int[][] B) {
+        int maxOverlaps = 0;
+
+        for (int yShift = 0; yShift < A.length; ++yShift)
+            for (int xShift = 0; xShift < A.length; ++xShift) {
+                maxOverlaps = Math.max(maxOverlaps, shiftAndCount(xShift, yShift, A, B));
+                maxOverlaps = Math.max(maxOverlaps, shiftAndCount(xShift, yShift, B, A));
+            }
+
+        return maxOverlaps;
     }
 }
