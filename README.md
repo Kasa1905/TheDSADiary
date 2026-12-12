@@ -761,6 +761,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0834-sum-of-distances-in-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0834-sum-of-distances-in-tree) |
 | [0837-new-21-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0837-new-21-game) |
+| [0838-push-dominoes](https://github.com/Kasa1905/TheDSADiary/tree/master/0838-push-dominoes) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -1527,6 +1528,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0830-positions-of-large-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0830-positions-of-large-groups) |
 | [0831-masking-personal-information](https://github.com/Kasa1905/TheDSADiary/tree/master/0831-masking-personal-information) |
 | [0833-find-and-replace-in-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0833-find-and-replace-in-string) |
+| [0838-push-dominoes](https://github.com/Kasa1905/TheDSADiary/tree/master/0838-push-dominoes) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1784,6 +1786,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0825-friends-of-appropriate-ages](https://github.com/Kasa1905/TheDSADiary/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/Kasa1905/TheDSADiary/tree/master/0826-most-profit-assigning-work) |
 | [0832-flipping-an-image](https://github.com/Kasa1905/TheDSADiary/tree/master/0832-flipping-an-image) |
+| [0838-push-dominoes](https://github.com/Kasa1905/TheDSADiary/tree/master/0838-push-dominoes) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kasa1905/TheDSADiary/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
