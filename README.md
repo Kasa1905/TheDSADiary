@@ -599,6 +599,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0812-largest-triangle-area](https://github.com/Kasa1905/TheDSADiary/tree/master/0812-largest-triangle-area) |
 | [0829-consecutive-numbers-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0829-consecutive-numbers-sum) |
 | [0836-rectangle-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0836-rectangle-overlap) |
+| [0837-new-21-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0837-new-21-game) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -759,6 +760,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0823-binary-trees-with-factors](https://github.com/Kasa1905/TheDSADiary/tree/master/0823-binary-trees-with-factors) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0834-sum-of-distances-in-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0834-sum-of-distances-in-tree) |
+| [0837-new-21-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0837-new-21-game) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -1589,6 +1591,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/Kasa1905/TheDSADiary/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0713-subarray-product-less-than-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0713-subarray-product-less-than-k) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Kasa1905/TheDSADiary/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0837-new-21-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0837-new-21-game) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Kasa1905/TheDSADiary/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2747-count-zero-request-servers](https://github.com/Kasa1905/TheDSADiary/tree/master/2747-count-zero-request-servers) |
@@ -2909,6 +2912,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/Kasa1905/TheDSADiary/tree/master/0470-implement-rand10-using-rand7) |
 | [0808-soup-servings](https://github.com/Kasa1905/TheDSADiary/tree/master/0808-soup-servings) |
+| [0837-new-21-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0837-new-21-game) |
 ## Longest Common Subsequence
 |  |
 | ------- |
