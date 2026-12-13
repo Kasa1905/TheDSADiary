@@ -401,6 +401,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [0840-magic-squares-in-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/0840-magic-squares-in-grid) |
+| [0843-guess-the-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0843-guess-the-word) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -603,6 +604,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0836-rectangle-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0836-rectangle-overlap) |
 | [0837-new-21-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0837-new-21-game) |
 | [0840-magic-squares-in-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/0840-magic-squares-in-grid) |
+| [0843-guess-the-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0843-guess-the-word) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -1539,6 +1541,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0838-push-dominoes](https://github.com/Kasa1905/TheDSADiary/tree/master/0838-push-dominoes) |
 | [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0842-split-array-into-fibonacci-sequence) |
+| [0843-guess-the-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0843-guess-the-word) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -2204,6 +2207,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0278-first-bad-version](https://github.com/Kasa1905/TheDSADiary/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Kasa1905/TheDSADiary/tree/master/0374-guess-number-higher-or-lower) |
+| [0843-guess-the-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0843-guess-the-word) |
 ## Segment Tree
 |  |
 | ------- |
@@ -2271,6 +2275,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0464-can-i-win](https://github.com/Kasa1905/TheDSADiary/tree/master/0464-can-i-win) |
 | [0486-predict-the-winner](https://github.com/Kasa1905/TheDSADiary/tree/master/0486-predict-the-winner) |
 | [0810-chalkboard-xor-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0810-chalkboard-xor-game) |
+| [0843-guess-the-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0843-guess-the-word) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1406-stone-game-iii) |
@@ -2384,6 +2389,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0292-nim-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0292-nim-game) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0778-swim-in-rising-water](https://github.com/Kasa1905/TheDSADiary/tree/master/0778-swim-in-rising-water) |
+| [0843-guess-the-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0843-guess-the-word) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/Kasa1905/TheDSADiary/tree/master/1872-stone-game-viii) |
