@@ -405,6 +405,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0845-longest-mountain-in-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0845-longest-mountain-in-array) |
 | [0846-hand-of-straights](https://github.com/Kasa1905/TheDSADiary/tree/master/0846-hand-of-straights) |
 | [0848-shifting-letters](https://github.com/Kasa1905/TheDSADiary/tree/master/0848-shifting-letters) |
+| [0849-maximize-distance-to-closest-person](https://github.com/Kasa1905/TheDSADiary/tree/master/0849-maximize-distance-to-closest-person) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
