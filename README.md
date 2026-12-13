@@ -400,6 +400,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0833-find-and-replace-in-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0833-find-and-replace-in-string) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
+| [0840-magic-squares-in-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/0840-magic-squares-in-grid) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -601,6 +602,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0829-consecutive-numbers-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0829-consecutive-numbers-sum) |
 | [0836-rectangle-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0836-rectangle-overlap) |
 | [0837-new-21-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0837-new-21-game) |
+| [0840-magic-squares-in-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/0840-magic-squares-in-grid) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -1341,6 +1343,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0833-find-and-replace-in-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0833-find-and-replace-in-string) |
 | [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
+| [0840-magic-squares-in-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/0840-magic-squares-in-grid) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -2084,6 +2087,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0827-making-a-large-island](https://github.com/Kasa1905/TheDSADiary/tree/master/0827-making-a-large-island) |
 | [0832-flipping-an-image](https://github.com/Kasa1905/TheDSADiary/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
+| [0840-magic-squares-in-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/0840-magic-squares-in-grid) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Kasa1905/TheDSADiary/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
