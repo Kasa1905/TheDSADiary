@@ -399,6 +399,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0832-flipping-an-image](https://github.com/Kasa1905/TheDSADiary/tree/master/0832-flipping-an-image) |
 | [0833-find-and-replace-in-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0833-find-and-replace-in-string) |
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
+| [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -893,6 +894,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0785-is-graph-bipartite](https://github.com/Kasa1905/TheDSADiary/tree/master/0785-is-graph-bipartite) |
 | [0803-bricks-falling-when-hit](https://github.com/Kasa1905/TheDSADiary/tree/master/0803-bricks-falling-when-hit) |
 | [0827-making-a-large-island](https://github.com/Kasa1905/TheDSADiary/tree/master/0827-making-a-large-island) |
+| [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1211,6 +1213,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0814-binary-tree-pruning](https://github.com/Kasa1905/TheDSADiary/tree/master/0814-binary-tree-pruning) |
 | [0827-making-a-large-island](https://github.com/Kasa1905/TheDSADiary/tree/master/0827-making-a-large-island) |
 | [0834-sum-of-distances-in-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0834-sum-of-distances-in-tree) |
+| [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1337,6 +1340,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0823-binary-trees-with-factors](https://github.com/Kasa1905/TheDSADiary/tree/master/0823-binary-trees-with-factors) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0833-find-and-replace-in-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0833-find-and-replace-in-string) |
+| [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1529,6 +1533,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0831-masking-personal-information](https://github.com/Kasa1905/TheDSADiary/tree/master/0831-masking-personal-information) |
 | [0833-find-and-replace-in-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0833-find-and-replace-in-string) |
 | [0838-push-dominoes](https://github.com/Kasa1905/TheDSADiary/tree/master/0838-push-dominoes) |
+| [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -2331,6 +2336,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0797-all-paths-from-source-to-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0797-all-paths-from-source-to-target) |
 | [0815-bus-routes](https://github.com/Kasa1905/TheDSADiary/tree/master/0815-bus-routes) |
 | [0827-making-a-large-island](https://github.com/Kasa1905/TheDSADiary/tree/master/0827-making-a-large-island) |
+| [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
