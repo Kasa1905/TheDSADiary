@@ -1542,6 +1542,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0842-split-array-into-fibonacci-sequence) |
 | [0843-guess-the-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0843-guess-the-word) |
+| [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1802,6 +1803,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0826-most-profit-assigning-work](https://github.com/Kasa1905/TheDSADiary/tree/master/0826-most-profit-assigning-work) |
 | [0832-flipping-an-image](https://github.com/Kasa1905/TheDSADiary/tree/master/0832-flipping-an-image) |
 | [0838-push-dominoes](https://github.com/Kasa1905/TheDSADiary/tree/master/0838-push-dominoes) |
+| [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kasa1905/TheDSADiary/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -1856,6 +1858,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0769-max-chunks-to-make-sorted) |
 | [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
+| [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
@@ -1901,6 +1904,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0735-asteroid-collision](https://github.com/Kasa1905/TheDSADiary/tree/master/0735-asteroid-collision) |
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
 | [0832-flipping-an-image](https://github.com/Kasa1905/TheDSADiary/tree/master/0832-flipping-an-image) |
+| [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Kasa1905/TheDSADiary/tree/master/2243-calculate-digit-sum-of-a-string) |
