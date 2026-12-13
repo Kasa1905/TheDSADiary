@@ -406,6 +406,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0846-hand-of-straights](https://github.com/Kasa1905/TheDSADiary/tree/master/0846-hand-of-straights) |
 | [0848-shifting-letters](https://github.com/Kasa1905/TheDSADiary/tree/master/0848-shifting-letters) |
 | [0849-maximize-distance-to-closest-person](https://github.com/Kasa1905/TheDSADiary/tree/master/0849-maximize-distance-to-closest-person) |
+| [0850-rectangle-area-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0850-rectangle-area-ii) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -2240,6 +2241,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0729-my-calendar-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
+| [0850-rectangle-area-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0850-rectangle-area-ii) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Kasa1905/TheDSADiary/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kasa1905/TheDSADiary/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -2454,6 +2456,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0729-my-calendar-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
+| [0850-rectangle-area-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0850-rectangle-area-ii) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Kasa1905/TheDSADiary/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Quicksort
@@ -2763,6 +2766,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0218-the-skyline-problem](https://github.com/Kasa1905/TheDSADiary/tree/master/0218-the-skyline-problem) |
 | [0391-perfect-rectangle](https://github.com/Kasa1905/TheDSADiary/tree/master/0391-perfect-rectangle) |
+| [0850-rectangle-area-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0850-rectangle-area-ii) |
 ## Queue
 |  |
 | ------- |
