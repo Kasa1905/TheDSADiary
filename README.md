@@ -1152,6 +1152,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/Kasa1905/TheDSADiary/tree/master/0814-binary-tree-pruning) |
 | [0834-sum-of-distances-in-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0834-sum-of-distances-in-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Kasa1905/TheDSADiary/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2846-minimum-edge-weight-equilibrium-queries-in-a-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/2846-minimum-edge-weight-equilibrium-queries-in-a-tree) |
@@ -1247,6 +1248,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [0841-keys-and-rooms](https://github.com/Kasa1905/TheDSADiary/tree/master/0841-keys-and-rooms) |
 | [0851-loud-and-rich](https://github.com/Kasa1905/TheDSADiary/tree/master/0851-loud-and-rich) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1378,6 +1380,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0846-hand-of-straights](https://github.com/Kasa1905/TheDSADiary/tree/master/0846-hand-of-straights) |
 | [0854-k-similar-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0854-k-similar-strings) |
 | [0859-buddy-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0859-buddy-strings) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -2249,6 +2252,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0703-kth-largest-element-in-a-stream](https://github.com/Kasa1905/TheDSADiary/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/Kasa1905/TheDSADiary/tree/master/0814-binary-tree-pruning) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Kasa1905/TheDSADiary/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Interactive
@@ -2406,6 +2410,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0854-k-similar-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0854-k-similar-strings) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -2540,6 +2545,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0563-binary-tree-tilt](https://github.com/Kasa1905/TheDSADiary/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/Kasa1905/TheDSADiary/tree/master/0687-longest-univalue-path) |
 | [0834-sum-of-distances-in-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0834-sum-of-distances-in-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -2831,11 +2837,13 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Lowest Common Ancestor
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Monotonic Queue
 |  |
 | ------- |
