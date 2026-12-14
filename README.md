@@ -621,6 +621,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0843-guess-the-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0843-guess-the-word) |
 | [0858-mirror-reflection](https://github.com/Kasa1905/TheDSADiary/tree/master/0858-mirror-reflection) |
 | [0866-prime-palindrome](https://github.com/Kasa1905/TheDSADiary/tree/master/0866-prime-palindrome) |
+| [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -1007,6 +1008,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0846-hand-of-straights](https://github.com/Kasa1905/TheDSADiary/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Kasa1905/TheDSADiary/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1385,6 +1387,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0854-k-similar-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0854-k-similar-strings) |
 | [0859-buddy-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0859-buddy-strings) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -2031,6 +2034,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0767-reorganize-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0767-reorganize-string) |
 | [0811-subdomain-visit-count](https://github.com/Kasa1905/TheDSADiary/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0819-most-common-word) |
+| [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
 | [2029-stone-game-ix](https://github.com/Kasa1905/TheDSADiary/tree/master/2029-stone-game-ix) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Kasa1905/TheDSADiary/tree/master/3312-sorted-gcd-pair-queries) |
@@ -2194,6 +2198,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0816-ambiguous-coordinates](https://github.com/Kasa1905/TheDSADiary/tree/master/0816-ambiguous-coordinates) |
 | [0829-consecutive-numbers-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0829-consecutive-numbers-sum) |
 | [0845-longest-mountain-in-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0845-longest-mountain-in-array) |
+| [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kasa1905/TheDSADiary/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kasa1905/TheDSADiary/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Kasa1905/TheDSADiary/tree/master/3411-maximum-subarray-with-equal-products) |
