@@ -413,6 +413,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Kasa1905/TheDSADiary/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0860-lemonade-change](https://github.com/Kasa1905/TheDSADiary/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0861-score-after-flipping-matrix) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -1640,6 +1641,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0713-subarray-product-less-than-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0713-subarray-product-less-than-k) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Kasa1905/TheDSADiary/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0837-new-21-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0837-new-21-game) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Kasa1905/TheDSADiary/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2747-count-zero-request-servers](https://github.com/Kasa1905/TheDSADiary/tree/master/2747-count-zero-request-servers) |
@@ -1712,6 +1714,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0825-friends-of-appropriate-ages](https://github.com/Kasa1905/TheDSADiary/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/Kasa1905/TheDSADiary/tree/master/0826-most-profit-assigning-work) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -2043,6 +2046,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0798-smallest-rotation-with-highest-score](https://github.com/Kasa1905/TheDSADiary/tree/master/0798-smallest-rotation-with-highest-score) |
 | [0813-largest-sum-of-averages](https://github.com/Kasa1905/TheDSADiary/tree/master/0813-largest-sum-of-averages) |
 | [0848-shifting-letters](https://github.com/Kasa1905/TheDSADiary/tree/master/0848-shifting-letters) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -2305,6 +2309,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0855-exam-room](https://github.com/Kasa1905/TheDSADiary/tree/master/0855-exam-room) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Kasa1905/TheDSADiary/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Kasa1905/TheDSADiary/tree/master/1882-process-tasks-using-servers) |
@@ -2811,6 +2816,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0622-design-circular-queue](https://github.com/Kasa1905/TheDSADiary/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Kasa1905/TheDSADiary/tree/master/0641-design-circular-deque) |
 | [0649-dota2-senate](https://github.com/Kasa1905/TheDSADiary/tree/master/0649-dota2-senate) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kasa1905/TheDSADiary/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -2830,6 +2836,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Kasa1905/TheDSADiary/tree/master/0239-sliding-window-maximum) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kasa1905/TheDSADiary/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bracket Sequences
 |  |
