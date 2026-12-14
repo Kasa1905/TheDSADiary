@@ -415,6 +415,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0861-score-after-flipping-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0861-score-after-flipping-matrix) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
+| [0867-transpose-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -1950,6 +1951,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0749-contain-virus](https://github.com/Kasa1905/TheDSADiary/tree/master/0749-contain-virus) |
 | [0832-flipping-an-image](https://github.com/Kasa1905/TheDSADiary/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
+| [0867-transpose-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Kasa1905/TheDSADiary/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -2147,6 +2149,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0840-magic-squares-in-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/0840-magic-squares-in-grid) |
 | [0861-score-after-flipping-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0861-score-after-flipping-matrix) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
+| [0867-transpose-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0867-transpose-matrix) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Kasa1905/TheDSADiary/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
