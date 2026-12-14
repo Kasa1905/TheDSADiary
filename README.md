@@ -414,6 +414,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0860-lemonade-change](https://github.com/Kasa1905/TheDSADiary/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0861-score-after-flipping-matrix) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -1074,6 +1075,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0832-flipping-an-image](https://github.com/Kasa1905/TheDSADiary/tree/master/0832-flipping-an-image) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0861-score-after-flipping-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0861-score-after-flipping-matrix) |
+| [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [2846-minimum-edge-weight-equilibrium-queries-in-a-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/2846-minimum-edge-weight-equilibrium-queries-in-a-tree) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kasa1905/TheDSADiary/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -2139,6 +2141,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0835-image-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0835-image-overlap) |
 | [0840-magic-squares-in-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/0840-magic-squares-in-grid) |
 | [0861-score-after-flipping-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0861-score-after-flipping-matrix) |
+| [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Kasa1905/TheDSADiary/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -2402,6 +2405,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0841-keys-and-rooms](https://github.com/Kasa1905/TheDSADiary/tree/master/0841-keys-and-rooms) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0854-k-similar-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0854-k-similar-strings) |
+| [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
