@@ -2290,6 +2290,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0778-swim-in-rising-water](https://github.com/Kasa1905/TheDSADiary/tree/master/0778-swim-in-rising-water) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0855-exam-room](https://github.com/Kasa1905/TheDSADiary/tree/master/0855-exam-room) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Kasa1905/TheDSADiary/tree/master/1882-process-tasks-using-servers) |
@@ -2469,6 +2470,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
 | [0850-rectangle-area-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0850-rectangle-area-ii) |
+| [0855-exam-room](https://github.com/Kasa1905/TheDSADiary/tree/master/0855-exam-room) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Kasa1905/TheDSADiary/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Quicksort
@@ -2606,6 +2608,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0731-my-calendar-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
 | [0745-prefix-and-suffix-search](https://github.com/Kasa1905/TheDSADiary/tree/master/0745-prefix-and-suffix-search) |
+| [0855-exam-room](https://github.com/Kasa1905/TheDSADiary/tree/master/0855-exam-room) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
