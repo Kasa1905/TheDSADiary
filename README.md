@@ -411,6 +411,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0852-peak-index-in-a-mountain-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Kasa1905/TheDSADiary/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0860-lemonade-change](https://github.com/Kasa1905/TheDSADiary/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -871,6 +872,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0826-most-profit-assigning-work](https://github.com/Kasa1905/TheDSADiary/tree/master/0826-most-profit-assigning-work) |
 | [0846-hand-of-straights](https://github.com/Kasa1905/TheDSADiary/tree/master/0846-hand-of-straights) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Kasa1905/TheDSADiary/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0860-lemonade-change](https://github.com/Kasa1905/TheDSADiary/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
