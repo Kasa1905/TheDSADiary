@@ -416,6 +416,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0867-transpose-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0867-transpose-matrix) |
+| [0870-advantage-shuffle](https://github.com/Kasa1905/TheDSADiary/tree/master/0870-advantage-shuffle) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -881,6 +882,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Kasa1905/TheDSADiary/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0860-lemonade-change](https://github.com/Kasa1905/TheDSADiary/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0861-score-after-flipping-matrix) |
+| [0870-advantage-shuffle](https://github.com/Kasa1905/TheDSADiary/tree/master/0870-advantage-shuffle) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -1009,6 +1011,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Kasa1905/TheDSADiary/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
+| [0870-advantage-shuffle](https://github.com/Kasa1905/TheDSADiary/tree/master/0870-advantage-shuffle) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1852,6 +1855,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0838-push-dominoes](https://github.com/Kasa1905/TheDSADiary/tree/master/0838-push-dominoes) |
 | [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
 | [0845-longest-mountain-in-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0845-longest-mountain-in-array) |
+| [0870-advantage-shuffle](https://github.com/Kasa1905/TheDSADiary/tree/master/0870-advantage-shuffle) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kasa1905/TheDSADiary/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
