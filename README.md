@@ -409,6 +409,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0850-rectangle-area-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0850-rectangle-area-ii) |
 | [0851-loud-and-rich](https://github.com/Kasa1905/TheDSADiary/tree/master/0851-loud-and-rich) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -991,6 +992,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0826-most-profit-assigning-work](https://github.com/Kasa1905/TheDSADiary/tree/master/0826-most-profit-assigning-work) |
 | [0833-find-and-replace-in-string](https://github.com/Kasa1905/TheDSADiary/tree/master/0833-find-and-replace-in-string) |
 | [0846-hand-of-straights](https://github.com/Kasa1905/TheDSADiary/tree/master/0846-hand-of-straights) |
+| [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1876,6 +1878,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0769-max-chunks-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0769-max-chunks-to-make-sorted) |
 | [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
 | [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
+| [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
@@ -1901,6 +1904,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0739-daily-temperatures](https://github.com/Kasa1905/TheDSADiary/tree/master/0739-daily-temperatures) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0769-max-chunks-to-make-sorted) |
+| [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kasa1905/TheDSADiary/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Simulation
 |  |
