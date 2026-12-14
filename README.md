@@ -619,6 +619,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0840-magic-squares-in-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/0840-magic-squares-in-grid) |
 | [0843-guess-the-word](https://github.com/Kasa1905/TheDSADiary/tree/master/0843-guess-the-word) |
 | [0858-mirror-reflection](https://github.com/Kasa1905/TheDSADiary/tree/master/0858-mirror-reflection) |
+| [0866-prime-palindrome](https://github.com/Kasa1905/TheDSADiary/tree/master/0866-prime-palindrome) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
@@ -814,6 +815,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0204-count-primes](https://github.com/Kasa1905/TheDSADiary/tree/master/0204-count-primes) |
 | [0858-mirror-reflection](https://github.com/Kasa1905/TheDSADiary/tree/master/0858-mirror-reflection) |
+| [0866-prime-palindrome](https://github.com/Kasa1905/TheDSADiary/tree/master/0866-prime-palindrome) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Kasa1905/TheDSADiary/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Kasa1905/TheDSADiary/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -2748,6 +2750,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0204-count-primes](https://github.com/Kasa1905/TheDSADiary/tree/master/0204-count-primes) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Kasa1905/TheDSADiary/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0866-prime-palindrome](https://github.com/Kasa1905/TheDSADiary/tree/master/0866-prime-palindrome) |
 ## Sieve Theory
 |  |
 | ------- |
