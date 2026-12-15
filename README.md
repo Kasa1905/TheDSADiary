@@ -1870,6 +1870,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
 | [0845-longest-mountain-in-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0845-longest-mountain-in-array) |
 | [0870-advantage-shuffle](https://github.com/Kasa1905/TheDSADiary/tree/master/0870-advantage-shuffle) |
+| [0876-middle-of-the-linked-list](https://github.com/Kasa1905/TheDSADiary/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kasa1905/TheDSADiary/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -2025,6 +2026,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0707-design-linked-list](https://github.com/Kasa1905/TheDSADiary/tree/master/0707-design-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/Kasa1905/TheDSADiary/tree/master/0725-split-linked-list-in-parts) |
 | [0817-linked-list-components](https://github.com/Kasa1905/TheDSADiary/tree/master/0817-linked-list-components) |
+| [0876-middle-of-the-linked-list](https://github.com/Kasa1905/TheDSADiary/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Kasa1905/TheDSADiary/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Combinatorics
 |  |
