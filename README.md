@@ -629,6 +629,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0866-prime-palindrome](https://github.com/Kasa1905/TheDSADiary/tree/master/0866-prime-palindrome) |
 | [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
+| [0878-nth-magical-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0878-nth-magical-number) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Kasa1905/TheDSADiary/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -1744,6 +1745,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0852-peak-index-in-a-mountain-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0875-koko-eating-bananas](https://github.com/Kasa1905/TheDSADiary/tree/master/0875-koko-eating-bananas) |
+| [0878-nth-magical-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0878-nth-magical-number) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -3084,10 +3086,12 @@ Each problem folder typically includes the accepted Java solution, problem notes
 |  |
 | ------- |
 | [0858-mirror-reflection](https://github.com/Kasa1905/TheDSADiary/tree/master/0858-mirror-reflection) |
+| [0878-nth-magical-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0878-nth-magical-number) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
+| [0878-nth-magical-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0878-nth-magical-number) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 ## Dijkstra's Algorithm
 |  |
