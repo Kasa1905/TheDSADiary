@@ -418,6 +418,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0867-transpose-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0867-transpose-matrix) |
 | [0870-advantage-shuffle](https://github.com/Kasa1905/TheDSADiary/tree/master/0870-advantage-shuffle) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0871-minimum-number-of-refueling-stops) |
+| [0873-length-of-longest-fibonacci-subsequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -790,6 +791,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0845-longest-mountain-in-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0845-longest-mountain-in-array) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0871-minimum-number-of-refueling-stops) |
+| [0873-length-of-longest-fibonacci-subsequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -1398,6 +1400,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0859-buddy-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0859-buddy-strings) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
+| [0873-length-of-longest-fibonacci-subsequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
