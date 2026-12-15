@@ -422,6 +422,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0874-walking-robot-simulation](https://github.com/Kasa1905/TheDSADiary/tree/master/0874-walking-robot-simulation) |
 | [0875-koko-eating-bananas](https://github.com/Kasa1905/TheDSADiary/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
+| [0879-profitable-schemes](https://github.com/Kasa1905/TheDSADiary/tree/master/0879-profitable-schemes) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -796,6 +797,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0871-minimum-number-of-refueling-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
+| [0879-profitable-schemes](https://github.com/Kasa1905/TheDSADiary/tree/master/0879-profitable-schemes) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1406-stone-game-iii) |
@@ -2916,6 +2918,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0494-target-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0518-coin-change-ii) |
 | [0638-shopping-offers](https://github.com/Kasa1905/TheDSADiary/tree/master/0638-shopping-offers) |
+| [0879-profitable-schemes](https://github.com/Kasa1905/TheDSADiary/tree/master/0879-profitable-schemes) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -3034,6 +3037,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0416-partition-equal-subset-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/Kasa1905/TheDSADiary/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0494-target-sum) |
+| [0879-profitable-schemes](https://github.com/Kasa1905/TheDSADiary/tree/master/0879-profitable-schemes) |
 ## Bitmask
 |  |
 | ------- |
