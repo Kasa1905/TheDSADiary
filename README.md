@@ -424,6 +424,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0879-profitable-schemes](https://github.com/Kasa1905/TheDSADiary/tree/master/0879-profitable-schemes) |
 | [0881-boats-to-save-people](https://github.com/Kasa1905/TheDSADiary/tree/master/0881-boats-to-save-people) |
+| [0883-projection-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0883-projection-area-of-3d-shapes) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -632,6 +633,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0878-nth-magical-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0878-nth-magical-number) |
+| [0883-projection-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0883-projection-area-of-3d-shapes) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Kasa1905/TheDSADiary/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -2186,6 +2188,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0861-score-after-flipping-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0861-score-after-flipping-matrix) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0867-transpose-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0867-transpose-matrix) |
+| [0883-projection-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0883-projection-area-of-3d-shapes) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Kasa1905/TheDSADiary/tree/master/1992-find-all-groups-of-farmland) |
@@ -2717,6 +2720,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0812-largest-triangle-area](https://github.com/Kasa1905/TheDSADiary/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/Kasa1905/TheDSADiary/tree/master/0836-rectangle-overlap) |
 | [0858-mirror-reflection](https://github.com/Kasa1905/TheDSADiary/tree/master/0858-mirror-reflection) |
+| [0883-projection-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0883-projection-area-of-3d-shapes) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Kasa1905/TheDSADiary/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Euclidean Algorithm
 |  |
