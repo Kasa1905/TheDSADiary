@@ -1606,6 +1606,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0848-shifting-letters](https://github.com/Kasa1905/TheDSADiary/tree/master/0848-shifting-letters) |
 | [0854-k-similar-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0854-k-similar-strings) |
 | [0859-buddy-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0859-buddy-strings) |
+| [0880-decoded-string-at-index](https://github.com/Kasa1905/TheDSADiary/tree/master/0880-decoded-string-at-index) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -1931,6 +1932,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0770-basic-calculator-iv](https://github.com/Kasa1905/TheDSADiary/tree/master/0770-basic-calculator-iv) |
 | [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
 | [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
+| [0880-decoded-string-at-index](https://github.com/Kasa1905/TheDSADiary/tree/master/0880-decoded-string-at-index) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
