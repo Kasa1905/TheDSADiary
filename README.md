@@ -646,6 +646,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0887-super-egg-drop](https://github.com/Kasa1905/TheDSADiary/tree/master/0887-super-egg-drop) |
 | [0891-sum-of-subsequence-widths](https://github.com/Kasa1905/TheDSADiary/tree/master/0891-sum-of-subsequence-widths) |
 | [0892-surface-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0892-surface-area-of-3d-shapes) |
+| [0899-orderly-queue](https://github.com/Kasa1905/TheDSADiary/tree/master/0899-orderly-queue) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Kasa1905/TheDSADiary/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -1048,6 +1049,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [0891-sum-of-subsequence-widths](https://github.com/Kasa1905/TheDSADiary/tree/master/0891-sum-of-subsequence-widths) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0893-groups-of-special-equivalent-strings) |
+| [0899-orderly-queue](https://github.com/Kasa1905/TheDSADiary/tree/master/0899-orderly-queue) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1645,6 +1647,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0884-uncommon-words-from-two-sentences](https://github.com/Kasa1905/TheDSADiary/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0890-find-and-replace-pattern](https://github.com/Kasa1905/TheDSADiary/tree/master/0890-find-and-replace-pattern) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0893-groups-of-special-equivalent-strings) |
+| [0899-orderly-queue](https://github.com/Kasa1905/TheDSADiary/tree/master/0899-orderly-queue) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
@@ -3204,4 +3207,8 @@ Each problem folder typically includes the accepted Java solution, problem notes
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Kasa1905/TheDSADiary/tree/master/0881-boats-to-save-people) |
+## Lexicographically Minimal String Rotation
+|  |
+| ------- |
+| [0899-orderly-queue](https://github.com/Kasa1905/TheDSADiary/tree/master/0899-orderly-queue) |
 <!---LeetCode Topics End-->
