@@ -425,6 +425,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0879-profitable-schemes](https://github.com/Kasa1905/TheDSADiary/tree/master/0879-profitable-schemes) |
 | [0881-boats-to-save-people](https://github.com/Kasa1905/TheDSADiary/tree/master/0881-boats-to-save-people) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0883-projection-area-of-3d-shapes) |
+| [0885-spiral-matrix-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0885-spiral-matrix-iii) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1992,6 +1993,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0867-transpose-matrix) |
 | [0874-walking-robot-simulation](https://github.com/Kasa1905/TheDSADiary/tree/master/0874-walking-robot-simulation) |
+| [0885-spiral-matrix-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0885-spiral-matrix-iii) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Kasa1905/TheDSADiary/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -2194,6 +2196,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0867-transpose-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0867-transpose-matrix) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0883-projection-area-of-3d-shapes) |
+| [0885-spiral-matrix-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0885-spiral-matrix-iii) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Kasa1905/TheDSADiary/tree/master/1992-find-all-groups-of-farmland) |
