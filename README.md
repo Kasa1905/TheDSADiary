@@ -1979,6 +1979,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0880-decoded-string-at-index](https://github.com/Kasa1905/TheDSADiary/tree/master/0880-decoded-string-at-index) |
 | [0895-maximum-frequency-stack](https://github.com/Kasa1905/TheDSADiary/tree/master/0895-maximum-frequency-stack) |
 | [0897-increasing-order-search-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0897-increasing-order-search-tree) |
+| [0901-online-stock-span](https://github.com/Kasa1905/TheDSADiary/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
@@ -2005,6 +2006,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0769-max-chunks-to-make-sorted) |
 | [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
+| [0901-online-stock-span](https://github.com/Kasa1905/TheDSADiary/tree/master/0901-online-stock-span) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kasa1905/TheDSADiary/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Simulation
 |  |
@@ -2748,6 +2750,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0855-exam-room](https://github.com/Kasa1905/TheDSADiary/tree/master/0855-exam-room) |
 | [0895-maximum-frequency-stack](https://github.com/Kasa1905/TheDSADiary/tree/master/0895-maximum-frequency-stack) |
 | [0900-rle-iterator](https://github.com/Kasa1905/TheDSADiary/tree/master/0900-rle-iterator) |
+| [0901-online-stock-span](https://github.com/Kasa1905/TheDSADiary/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
@@ -3014,6 +3017,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0295-find-median-from-data-stream](https://github.com/Kasa1905/TheDSADiary/tree/master/0295-find-median-from-data-stream) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/Kasa1905/TheDSADiary/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Kasa1905/TheDSADiary/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/Kasa1905/TheDSADiary/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 ## Longest Increasing Subsequence
 |  |
