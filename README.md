@@ -636,6 +636,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0878-nth-magical-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0878-nth-magical-number) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0883-projection-area-of-3d-shapes) |
+| [0887-super-egg-drop](https://github.com/Kasa1905/TheDSADiary/tree/master/0887-super-egg-drop) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Kasa1905/TheDSADiary/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -803,6 +804,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0877-stone-game](https://github.com/Kasa1905/TheDSADiary/tree/master/0877-stone-game) |
 | [0879-profitable-schemes](https://github.com/Kasa1905/TheDSADiary/tree/master/0879-profitable-schemes) |
+| [0887-super-egg-drop](https://github.com/Kasa1905/TheDSADiary/tree/master/0887-super-egg-drop) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1406-stone-game-iii) |
@@ -1761,6 +1763,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0875-koko-eating-bananas](https://github.com/Kasa1905/TheDSADiary/tree/master/0875-koko-eating-bananas) |
 | [0878-nth-magical-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0878-nth-magical-number) |
+| [0887-super-egg-drop](https://github.com/Kasa1905/TheDSADiary/tree/master/0887-super-egg-drop) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
