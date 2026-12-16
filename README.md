@@ -1436,6 +1436,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Kasa1905/TheDSADiary/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0890-find-and-replace-pattern](https://github.com/Kasa1905/TheDSADiary/tree/master/0890-find-and-replace-pattern) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0893-groups-of-special-equivalent-strings) |
+| [0895-maximum-frequency-stack](https://github.com/Kasa1905/TheDSADiary/tree/master/0895-maximum-frequency-stack) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
@@ -1966,6 +1967,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0844-backspace-string-compare](https://github.com/Kasa1905/TheDSADiary/tree/master/0844-backspace-string-compare) |
 | [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
 | [0880-decoded-string-at-index](https://github.com/Kasa1905/TheDSADiary/tree/master/0880-decoded-string-at-index) |
+| [0895-maximum-frequency-stack](https://github.com/Kasa1905/TheDSADiary/tree/master/0895-maximum-frequency-stack) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
@@ -2589,6 +2591,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
 | [0850-rectangle-area-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0850-rectangle-area-ii) |
 | [0855-exam-room](https://github.com/Kasa1905/TheDSADiary/tree/master/0855-exam-room) |
+| [0895-maximum-frequency-stack](https://github.com/Kasa1905/TheDSADiary/tree/master/0895-maximum-frequency-stack) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Kasa1905/TheDSADiary/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Quicksort
@@ -2729,6 +2732,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0732-my-calendar-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0732-my-calendar-iii) |
 | [0745-prefix-and-suffix-search](https://github.com/Kasa1905/TheDSADiary/tree/master/0745-prefix-and-suffix-search) |
 | [0855-exam-room](https://github.com/Kasa1905/TheDSADiary/tree/master/0855-exam-room) |
+| [0895-maximum-frequency-stack](https://github.com/Kasa1905/TheDSADiary/tree/master/0895-maximum-frequency-stack) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
