@@ -433,6 +433,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0892-surface-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0892-surface-area-of-3d-shapes) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0896-monotonic-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0896-monotonic-array) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/Kasa1905/TheDSADiary/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -814,6 +815,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0879-profitable-schemes](https://github.com/Kasa1905/TheDSADiary/tree/master/0879-profitable-schemes) |
 | [0887-super-egg-drop](https://github.com/Kasa1905/TheDSADiary/tree/master/0887-super-egg-drop) |
 | [0894-all-possible-full-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0894-all-possible-full-binary-trees) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/Kasa1905/TheDSADiary/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1406-stone-game-iii) |
@@ -1118,6 +1120,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0861-score-after-flipping-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0861-score-after-flipping-matrix) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/Kasa1905/TheDSADiary/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0868-binary-gap](https://github.com/Kasa1905/TheDSADiary/tree/master/0868-binary-gap) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/Kasa1905/TheDSADiary/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [2846-minimum-edge-weight-equilibrium-queries-in-a-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/2846-minimum-edge-weight-equilibrium-queries-in-a-tree) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kasa1905/TheDSADiary/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
