@@ -446,6 +446,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0912-sort-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0912-sort-an-array) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0915-partition-array-into-disjoint-intervals](https://github.com/Kasa1905/TheDSADiary/tree/master/0915-partition-array-into-disjoint-intervals) |
+| [0916-word-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0916-word-subsets) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1476,6 +1477,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0904-fruit-into-baskets](https://github.com/Kasa1905/TheDSADiary/tree/master/0904-fruit-into-baskets) |
 | [0911-online-election](https://github.com/Kasa1905/TheDSADiary/tree/master/0911-online-election) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0916-word-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0916-word-subsets) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
@@ -1682,6 +1684,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/Kasa1905/TheDSADiary/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0903-valid-permutations-for-di-sequence) |
 | [0906-super-palindromes](https://github.com/Kasa1905/TheDSADiary/tree/master/0906-super-palindromes) |
+| [0916-word-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0916-word-subsets) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
