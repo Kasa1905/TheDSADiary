@@ -438,6 +438,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/Kasa1905/TheDSADiary/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0904-fruit-into-baskets](https://github.com/Kasa1905/TheDSADiary/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/Kasa1905/TheDSADiary/tree/master/0905-sort-array-by-parity) |
+| [0907-sum-of-subarray-minimums](https://github.com/Kasa1905/TheDSADiary/tree/master/0907-sum-of-subarray-minimums) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -826,6 +827,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0898-bitwise-ors-of-subarrays](https://github.com/Kasa1905/TheDSADiary/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/Kasa1905/TheDSADiary/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0903-valid-permutations-for-di-sequence) |
+| [0907-sum-of-subarray-minimums](https://github.com/Kasa1905/TheDSADiary/tree/master/0907-sum-of-subarray-minimums) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1406-stone-game-iii) |
@@ -1996,6 +1998,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0895-maximum-frequency-stack](https://github.com/Kasa1905/TheDSADiary/tree/master/0895-maximum-frequency-stack) |
 | [0897-increasing-order-search-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0897-increasing-order-search-tree) |
 | [0901-online-stock-span](https://github.com/Kasa1905/TheDSADiary/tree/master/0901-online-stock-span) |
+| [0907-sum-of-subarray-minimums](https://github.com/Kasa1905/TheDSADiary/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
@@ -2023,6 +2026,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0769-max-chunks-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0769-max-chunks-to-make-sorted) |
 | [0853-car-fleet](https://github.com/Kasa1905/TheDSADiary/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/Kasa1905/TheDSADiary/tree/master/0901-online-stock-span) |
+| [0907-sum-of-subarray-minimums](https://github.com/Kasa1905/TheDSADiary/tree/master/0907-sum-of-subarray-minimums) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kasa1905/TheDSADiary/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Simulation
 |  |
