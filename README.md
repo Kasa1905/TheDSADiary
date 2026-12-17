@@ -441,6 +441,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0907-sum-of-subarray-minimums](https://github.com/Kasa1905/TheDSADiary/tree/master/0907-sum-of-subarray-minimums) |
 | [0908-smallest-range-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0908-smallest-range-i) |
 | [0909-snakes-and-ladders](https://github.com/Kasa1905/TheDSADiary/tree/master/0909-snakes-and-ladders) |
+| [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -658,6 +659,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/Kasa1905/TheDSADiary/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0906-super-palindromes](https://github.com/Kasa1905/TheDSADiary/tree/master/0906-super-palindromes) |
 | [0908-smallest-range-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0908-smallest-range-i) |
+| [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Kasa1905/TheDSADiary/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -929,6 +931,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0870-advantage-shuffle](https://github.com/Kasa1905/TheDSADiary/tree/master/0870-advantage-shuffle) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/Kasa1905/TheDSADiary/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0881-boats-to-save-people](https://github.com/Kasa1905/TheDSADiary/tree/master/0881-boats-to-save-people) |
+| [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -1065,6 +1068,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0893-groups-of-special-equivalent-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0899-orderly-queue](https://github.com/Kasa1905/TheDSADiary/tree/master/0899-orderly-queue) |
 | [0905-sort-array-by-parity](https://github.com/Kasa1905/TheDSADiary/tree/master/0905-sort-array-by-parity) |
+| [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
