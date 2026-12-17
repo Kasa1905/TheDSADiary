@@ -442,6 +442,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0908-smallest-range-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0908-smallest-range-i) |
 | [0909-snakes-and-ladders](https://github.com/Kasa1905/TheDSADiary/tree/master/0909-snakes-and-ladders) |
 | [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
+| [0911-online-election](https://github.com/Kasa1905/TheDSADiary/tree/master/0911-online-election) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1465,6 +1466,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0893-groups-of-special-equivalent-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0895-maximum-frequency-stack](https://github.com/Kasa1905/TheDSADiary/tree/master/0895-maximum-frequency-stack) |
 | [0904-fruit-into-baskets](https://github.com/Kasa1905/TheDSADiary/tree/master/0904-fruit-into-baskets) |
+| [0911-online-election](https://github.com/Kasa1905/TheDSADiary/tree/master/0911-online-election) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
@@ -1817,6 +1819,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0887-super-egg-drop](https://github.com/Kasa1905/TheDSADiary/tree/master/0887-super-egg-drop) |
 | [0888-fair-candy-swap](https://github.com/Kasa1905/TheDSADiary/tree/master/0888-fair-candy-swap) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/Kasa1905/TheDSADiary/tree/master/0902-numbers-at-most-n-given-digit-set) |
+| [0911-online-election](https://github.com/Kasa1905/TheDSADiary/tree/master/0911-online-election) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -2783,6 +2786,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0895-maximum-frequency-stack](https://github.com/Kasa1905/TheDSADiary/tree/master/0895-maximum-frequency-stack) |
 | [0900-rle-iterator](https://github.com/Kasa1905/TheDSADiary/tree/master/0900-rle-iterator) |
 | [0901-online-stock-span](https://github.com/Kasa1905/TheDSADiary/tree/master/0901-online-stock-span) |
+| [0911-online-election](https://github.com/Kasa1905/TheDSADiary/tree/master/0911-online-election) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
