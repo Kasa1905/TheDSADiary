@@ -444,6 +444,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
 | [0911-online-election](https://github.com/Kasa1905/TheDSADiary/tree/master/0911-online-election) |
 | [0912-sort-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0912-sort-an-array) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -663,6 +664,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0908-smallest-range-i](https://github.com/Kasa1905/TheDSADiary/tree/master/0908-smallest-range-i) |
 | [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
 | [0913-cat-and-mouse](https://github.com/Kasa1905/TheDSADiary/tree/master/0913-cat-and-mouse) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Kasa1905/TheDSADiary/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -869,6 +871,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0204-count-primes](https://github.com/Kasa1905/TheDSADiary/tree/master/0204-count-primes) |
 | [0858-mirror-reflection](https://github.com/Kasa1905/TheDSADiary/tree/master/0858-mirror-reflection) |
 | [0866-prime-palindrome](https://github.com/Kasa1905/TheDSADiary/tree/master/0866-prime-palindrome) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Kasa1905/TheDSADiary/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Kasa1905/TheDSADiary/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -1471,6 +1474,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0895-maximum-frequency-stack](https://github.com/Kasa1905/TheDSADiary/tree/master/0895-maximum-frequency-stack) |
 | [0904-fruit-into-baskets](https://github.com/Kasa1905/TheDSADiary/tree/master/0904-fruit-into-baskets) |
 | [0911-online-election](https://github.com/Kasa1905/TheDSADiary/tree/master/0911-online-election) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
@@ -2147,6 +2151,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Kasa1905/TheDSADiary/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0900-rle-iterator](https://github.com/Kasa1905/TheDSADiary/tree/master/0900-rle-iterator) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [2029-stone-game-ix](https://github.com/Kasa1905/TheDSADiary/tree/master/2029-stone-game-ix) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Kasa1905/TheDSADiary/tree/master/3312-sorted-gcd-pair-queries) |
@@ -2839,6 +2844,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0365-water-and-jug-problem](https://github.com/Kasa1905/TheDSADiary/tree/master/0365-water-and-jug-problem) |
 | [0592-fraction-addition-and-subtraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0592-fraction-addition-and-subtraction) |
 | [0780-reaching-points](https://github.com/Kasa1905/TheDSADiary/tree/master/0780-reaching-points) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
@@ -2848,6 +2854,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0592-fraction-addition-and-subtraction](https://github.com/Kasa1905/TheDSADiary/tree/master/0592-fraction-addition-and-subtraction) |
 | [0780-reaching-points](https://github.com/Kasa1905/TheDSADiary/tree/master/0780-reaching-points) |
 | [0858-mirror-reflection](https://github.com/Kasa1905/TheDSADiary/tree/master/0858-mirror-reflection) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 ## Bucket Sort
 |  |
