@@ -452,6 +452,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0944-delete-columns-to-make-sorted) |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -955,6 +956,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Kasa1905/TheDSADiary/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -1093,6 +1095,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
 | [0912-sort-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0922-sort-array-by-parity-ii) |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -2182,6 +2185,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0884-uncommon-words-from-two-sentences](https://github.com/Kasa1905/TheDSADiary/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0900-rle-iterator](https://github.com/Kasa1905/TheDSADiary/tree/master/0900-rle-iterator) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [2029-stone-game-ix](https://github.com/Kasa1905/TheDSADiary/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
