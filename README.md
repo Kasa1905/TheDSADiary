@@ -453,6 +453,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0944-delete-columns-to-make-sorted) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
+| [0946-validate-stack-sequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0946-validate-stack-sequences) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -2050,6 +2051,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0901-online-stock-span](https://github.com/Kasa1905/TheDSADiary/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Kasa1905/TheDSADiary/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0946-validate-stack-sequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0946-validate-stack-sequences) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -2101,6 +2103,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0867-transpose-matrix](https://github.com/Kasa1905/TheDSADiary/tree/master/0867-transpose-matrix) |
 | [0874-walking-robot-simulation](https://github.com/Kasa1905/TheDSADiary/tree/master/0874-walking-robot-simulation) |
 | [0885-spiral-matrix-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0885-spiral-matrix-iii) |
+| [0946-validate-stack-sequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0946-validate-stack-sequences) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Kasa1905/TheDSADiary/tree/master/2243-calculate-digit-sum-of-a-string) |
