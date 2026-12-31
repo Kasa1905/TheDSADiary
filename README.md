@@ -450,6 +450,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0918-maximum-sum-circular-subarray](https://github.com/Kasa1905/TheDSADiary/tree/master/0918-maximum-sum-circular-subarray) |
 | [0922-sort-array-by-parity-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/Kasa1905/TheDSADiary/tree/master/0923-3sum-with-multiplicity) |
+| [0924-minimize-malware-spread](https://github.com/Kasa1905/TheDSADiary/tree/master/0924-minimize-malware-spread) |
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0944-delete-columns-to-make-sorted) |
@@ -1021,6 +1022,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0827-making-a-large-island](https://github.com/Kasa1905/TheDSADiary/tree/master/0827-making-a-large-island) |
 | [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [0886-possible-bipartition](https://github.com/Kasa1905/TheDSADiary/tree/master/0886-possible-bipartition) |
+| [0924-minimize-malware-spread](https://github.com/Kasa1905/TheDSADiary/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0952-largest-component-size-by-common-factor](https://github.com/Kasa1905/TheDSADiary/tree/master/0952-largest-component-size-by-common-factor) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1380,6 +1382,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0872-leaf-similar-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0872-leaf-similar-trees) |
 | [0886-possible-bipartition](https://github.com/Kasa1905/TheDSADiary/tree/master/0886-possible-bipartition) |
 | [0897-increasing-order-search-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0897-increasing-order-search-tree) |
+| [0924-minimize-malware-spread](https://github.com/Kasa1905/TheDSADiary/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0951-flip-equivalent-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0951-flip-equivalent-binary-trees) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
@@ -1529,6 +1532,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0916-word-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0916-word-subsets) |
 | [0923-3sum-with-multiplicity](https://github.com/Kasa1905/TheDSADiary/tree/master/0923-3sum-with-multiplicity) |
+| [0924-minimize-malware-spread](https://github.com/Kasa1905/TheDSADiary/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0952-largest-component-size-by-common-factor](https://github.com/Kasa1905/TheDSADiary/tree/master/0952-largest-component-size-by-common-factor) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0953-verifying-an-alien-dictionary) |
@@ -2649,6 +2653,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0886-possible-bipartition](https://github.com/Kasa1905/TheDSADiary/tree/master/0886-possible-bipartition) |
 | [0909-snakes-and-ladders](https://github.com/Kasa1905/TheDSADiary/tree/master/0909-snakes-and-ladders) |
+| [0924-minimize-malware-spread](https://github.com/Kasa1905/TheDSADiary/tree/master/0924-minimize-malware-spread) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -2683,6 +2688,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0882-reachable-nodes-in-subdivided-graph](https://github.com/Kasa1905/TheDSADiary/tree/master/0882-reachable-nodes-in-subdivided-graph) |
 | [0886-possible-bipartition](https://github.com/Kasa1905/TheDSADiary/tree/master/0886-possible-bipartition) |
 | [0913-cat-and-mouse](https://github.com/Kasa1905/TheDSADiary/tree/master/0913-cat-and-mouse) |
+| [0924-minimize-malware-spread](https://github.com/Kasa1905/TheDSADiary/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/Kasa1905/TheDSADiary/tree/master/1791-find-center-of-star-graph) |
