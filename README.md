@@ -455,6 +455,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0946-validate-stack-sequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0946-validate-stack-sequences) |
 | [0948-bag-of-tokens](https://github.com/Kasa1905/TheDSADiary/tree/master/0948-bag-of-tokens) |
+| [0949-largest-time-for-given-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0949-largest-time-for-given-digits) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1718,6 +1719,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0944-delete-columns-to-make-sorted) |
+| [0949-largest-time-for-given-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0949-largest-time-for-given-digits) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -1918,6 +1920,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0797-all-paths-from-source-to-target](https://github.com/Kasa1905/TheDSADiary/tree/master/0797-all-paths-from-source-to-target) |
 | [0816-ambiguous-coordinates](https://github.com/Kasa1905/TheDSADiary/tree/master/0816-ambiguous-coordinates) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0842-split-array-into-fibonacci-sequence) |
+| [0949-largest-time-for-given-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0949-largest-time-for-given-digits) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Two Pointers
@@ -2373,6 +2376,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0845-longest-mountain-in-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0845-longest-mountain-in-array) |
 | [0869-reordered-power-of-2](https://github.com/Kasa1905/TheDSADiary/tree/master/0869-reordered-power-of-2) |
 | [0906-super-palindromes](https://github.com/Kasa1905/TheDSADiary/tree/master/0906-super-palindromes) |
+| [0949-largest-time-for-given-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0949-largest-time-for-given-digits) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Kasa1905/TheDSADiary/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kasa1905/TheDSADiary/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Kasa1905/TheDSADiary/tree/master/3411-maximum-subarray-with-equal-products) |
