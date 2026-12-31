@@ -449,6 +449,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0916-word-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0916-word-subsets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Kasa1905/TheDSADiary/tree/master/0918-maximum-sum-circular-subarray) |
 | [0922-sort-array-by-parity-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/Kasa1905/TheDSADiary/tree/master/0923-3sum-with-multiplicity) |
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0944-delete-columns-to-make-sorted) |
@@ -1116,6 +1117,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
 | [0912-sort-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/Kasa1905/TheDSADiary/tree/master/0923-3sum-with-multiplicity) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/Kasa1905/TheDSADiary/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Kasa1905/TheDSADiary/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -1525,6 +1527,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0911-online-election](https://github.com/Kasa1905/TheDSADiary/tree/master/0911-online-election) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0916-word-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0916-word-subsets) |
+| [0923-3sum-with-multiplicity](https://github.com/Kasa1905/TheDSADiary/tree/master/0923-3sum-with-multiplicity) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0952-largest-component-size-by-common-factor](https://github.com/Kasa1905/TheDSADiary/tree/master/0952-largest-component-size-by-common-factor) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0953-verifying-an-alien-dictionary) |
@@ -2024,6 +2027,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0905-sort-array-by-parity](https://github.com/Kasa1905/TheDSADiary/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/Kasa1905/TheDSADiary/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0922-sort-array-by-parity-ii) |
+| [0923-3sum-with-multiplicity](https://github.com/Kasa1905/TheDSADiary/tree/master/0923-3sum-with-multiplicity) |
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/Kasa1905/TheDSADiary/tree/master/0948-bag-of-tokens) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -2226,6 +2230,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0884-uncommon-words-from-two-sentences](https://github.com/Kasa1905/TheDSADiary/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0900-rle-iterator](https://github.com/Kasa1905/TheDSADiary/tree/master/0900-rle-iterator) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0923-3sum-with-multiplicity](https://github.com/Kasa1905/TheDSADiary/tree/master/0923-3sum-with-multiplicity) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [2029-stone-game-ix](https://github.com/Kasa1905/TheDSADiary/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/2053-kth-distinct-string-in-an-array) |
