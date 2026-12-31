@@ -1293,6 +1293,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Kasa1905/TheDSADiary/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0894-all-possible-full-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0894-all-possible-full-binary-trees) |
 | [0897-increasing-order-search-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0897-increasing-order-search-tree) |
+| [0919-complete-binary-tree-inserter](https://github.com/Kasa1905/TheDSADiary/tree/master/0919-complete-binary-tree-inserter) |
 | [0951-flip-equivalent-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0951-flip-equivalent-binary-trees) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Kasa1905/TheDSADiary/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -2513,6 +2514,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Kasa1905/TheDSADiary/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0894-all-possible-full-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0894-all-possible-full-binary-trees) |
 | [0897-increasing-order-search-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0897-increasing-order-search-tree) |
+| [0919-complete-binary-tree-inserter](https://github.com/Kasa1905/TheDSADiary/tree/master/0919-complete-binary-tree-inserter) |
 | [0951-flip-equivalent-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0951-flip-equivalent-binary-trees) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Kasa1905/TheDSADiary/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -2678,6 +2680,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0886-possible-bipartition](https://github.com/Kasa1905/TheDSADiary/tree/master/0886-possible-bipartition) |
 | [0909-snakes-and-ladders](https://github.com/Kasa1905/TheDSADiary/tree/master/0909-snakes-and-ladders) |
+| [0919-complete-binary-tree-inserter](https://github.com/Kasa1905/TheDSADiary/tree/master/0919-complete-binary-tree-inserter) |
 | [0924-minimize-malware-spread](https://github.com/Kasa1905/TheDSADiary/tree/master/0924-minimize-malware-spread) |
 | [0928-minimize-malware-spread-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0928-minimize-malware-spread-ii) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
@@ -2929,6 +2932,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0900-rle-iterator](https://github.com/Kasa1905/TheDSADiary/tree/master/0900-rle-iterator) |
 | [0901-online-stock-span](https://github.com/Kasa1905/TheDSADiary/tree/master/0901-online-stock-span) |
 | [0911-online-election](https://github.com/Kasa1905/TheDSADiary/tree/master/0911-online-election) |
+| [0919-complete-binary-tree-inserter](https://github.com/Kasa1905/TheDSADiary/tree/master/0919-complete-binary-tree-inserter) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kasa1905/TheDSADiary/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
