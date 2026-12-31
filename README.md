@@ -1001,6 +1001,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0827-making-a-large-island](https://github.com/Kasa1905/TheDSADiary/tree/master/0827-making-a-large-island) |
 | [0839-similar-string-groups](https://github.com/Kasa1905/TheDSADiary/tree/master/0839-similar-string-groups) |
 | [0886-possible-bipartition](https://github.com/Kasa1905/TheDSADiary/tree/master/0886-possible-bipartition) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1352,6 +1353,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0872-leaf-similar-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0872-leaf-similar-trees) |
 | [0886-possible-bipartition](https://github.com/Kasa1905/TheDSADiary/tree/master/0886-possible-bipartition) |
 | [0897-increasing-order-search-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0897-increasing-order-search-tree) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1498,6 +1500,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0911-online-election](https://github.com/Kasa1905/TheDSADiary/tree/master/0911-online-election) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Kasa1905/TheDSADiary/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0916-word-subsets](https://github.com/Kasa1905/TheDSADiary/tree/master/0916-word-subsets) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
@@ -2634,6 +2637,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0882-reachable-nodes-in-subdivided-graph](https://github.com/Kasa1905/TheDSADiary/tree/master/0882-reachable-nodes-in-subdivided-graph) |
 | [0886-possible-bipartition](https://github.com/Kasa1905/TheDSADiary/tree/master/0886-possible-bipartition) |
 | [0913-cat-and-mouse](https://github.com/Kasa1905/TheDSADiary/tree/master/0913-cat-and-mouse) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/Kasa1905/TheDSADiary/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/2076-process-restricted-friend-requests) |
@@ -3309,6 +3313,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Kasa1905/TheDSADiary/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/Kasa1905/TheDSADiary/tree/master/0886-possible-bipartition) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Meet in the Middle
 |  |
 | ------- |
