@@ -460,6 +460,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0952-largest-component-size-by-common-factor](https://github.com/Kasa1905/TheDSADiary/tree/master/0952-largest-component-size-by-common-factor) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0953-verifying-an-alien-dictionary) |
 | [0954-array-of-doubled-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/0954-array-of-doubled-pairs) |
+| [0955-delete-columns-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -968,6 +969,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/Kasa1905/TheDSADiary/tree/master/0948-bag-of-tokens) |
 | [0954-array-of-doubled-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/0954-array-of-doubled-pairs) |
+| [0955-delete-columns-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Kasa1905/TheDSADiary/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -1736,6 +1738,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0944-delete-columns-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0944-delete-columns-to-make-sorted) |
 | [0949-largest-time-for-given-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0949-largest-time-for-given-digits) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0953-verifying-an-alien-dictionary) |
+| [0955-delete-columns-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
