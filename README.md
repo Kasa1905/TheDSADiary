@@ -990,6 +990,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0881-boats-to-save-people](https://github.com/Kasa1905/TheDSADiary/tree/master/0881-boats-to-save-people) |
 | [0910-smallest-range-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0910-smallest-range-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0936-stamping-the-sequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0936-stamping-the-sequence) |
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/Kasa1905/TheDSADiary/tree/master/0948-bag-of-tokens) |
@@ -1781,6 +1782,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0925-long-pressed-name](https://github.com/Kasa1905/TheDSADiary/tree/master/0925-long-pressed-name) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/Kasa1905/TheDSADiary/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0929-unique-email-addresses](https://github.com/Kasa1905/TheDSADiary/tree/master/0929-unique-email-addresses) |
+| [0936-stamping-the-sequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0936-stamping-the-sequence) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
@@ -2137,6 +2139,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0901-online-stock-span](https://github.com/Kasa1905/TheDSADiary/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Kasa1905/TheDSADiary/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kasa1905/TheDSADiary/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0936-stamping-the-sequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0936-stamping-the-sequence) |
 | [0946-validate-stack-sequences](https://github.com/Kasa1905/TheDSADiary/tree/master/0946-validate-stack-sequences) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
@@ -3157,6 +3160,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Kasa1905/TheDSADiary/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Kasa1905/TheDSADiary/tree/master/0918-maximum-sum-circular-subarray) |
 | [0933-number-of-recent-calls](https://github.com/Kasa1905/TheDSADiary/tree/master/0933-number-of-recent-calls) |
+| [0936-stamping-the-sequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0936-stamping-the-sequence) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Kasa1905/TheDSADiary/tree/master/0950-reveal-cards-in-increasing-order) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kasa1905/TheDSADiary/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Boyer–Moore Majority Vote Algorithm
