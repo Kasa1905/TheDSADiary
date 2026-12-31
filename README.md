@@ -459,6 +459,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0931-minimum-falling-path-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0931-minimum-falling-path-sum) |
 | [0932-beautiful-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0932-beautiful-array) |
 | [0934-shortest-bridge](https://github.com/Kasa1905/TheDSADiary/tree/master/0934-shortest-bridge) |
+| [0937-reorder-data-in-log-files](https://github.com/Kasa1905/TheDSADiary/tree/master/0937-reorder-data-in-log-files) |
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0944-delete-columns-to-make-sorted) |
@@ -1141,6 +1142,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0912-sort-an-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/Kasa1905/TheDSADiary/tree/master/0923-3sum-with-multiplicity) |
+| [0937-reorder-data-in-log-files](https://github.com/Kasa1905/TheDSADiary/tree/master/0937-reorder-data-in-log-files) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/Kasa1905/TheDSADiary/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Kasa1905/TheDSADiary/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -1784,6 +1786,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0926-flip-string-to-monotone-increasing](https://github.com/Kasa1905/TheDSADiary/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0929-unique-email-addresses](https://github.com/Kasa1905/TheDSADiary/tree/master/0929-unique-email-addresses) |
 | [0936-stamping-the-sequence](https://github.com/Kasa1905/TheDSADiary/tree/master/0936-stamping-the-sequence) |
+| [0937-reorder-data-in-log-files](https://github.com/Kasa1905/TheDSADiary/tree/master/0937-reorder-data-in-log-files) |
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
