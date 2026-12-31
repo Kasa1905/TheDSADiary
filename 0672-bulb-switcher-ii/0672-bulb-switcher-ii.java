@@ -1,13 +1,21 @@
 class Solution {
     public int flipLights(int n, int presses) {
-        n = Math.min(n, 3);
-        if(presses == 0){
-            return 1;
-        }if(presses == 1){
-            return new int[]{2, 3, 4}[n - 1];
-        }if(presses == 2){
-            return new int[]{2, 4, 7}[n - 1];
+        Set<String> states = new HashSet<>();
+        for (int mask = 0; mask < 16; mask++) {
+            int ones = Integer.bitCount(mask);
+            if (presses < ones || (presses - ones) % 2 != 0) continue;
+            char[] s = new char[n];
+            Arrays.fill(s, '1');
+            for (int i = 0; i < n; i++) {
+                int flips = 0;
+                if ((mask & 1) != 0) flips++;
+                if ((mask & 2) != 0 && (i % 2 == 1)) flips++;
+                if ((mask & 4) != 0 && (i % 2 == 0)) flips++;
+                if ((mask & 8) != 0 && (i % 3 == 0)) flips++;
+                if (flips % 2 != 0) s[i] = '0';
+            }
+            states.add(new String(s));
         }
-        return (int)Math.pow(2, n);
+        return states.size();
     }
 }
