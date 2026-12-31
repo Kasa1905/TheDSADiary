@@ -460,6 +460,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0932-beautiful-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0932-beautiful-array) |
 | [0934-shortest-bridge](https://github.com/Kasa1905/TheDSADiary/tree/master/0934-shortest-bridge) |
 | [0937-reorder-data-in-log-files](https://github.com/Kasa1905/TheDSADiary/tree/master/0937-reorder-data-in-log-files) |
+| [0941-valid-mountain-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0941-valid-mountain-array) |
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Kasa1905/TheDSADiary/tree/master/0944-delete-columns-to-make-sorted) |
