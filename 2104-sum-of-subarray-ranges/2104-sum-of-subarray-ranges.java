@@ -1,24 +1,28 @@
 class Solution {
     public long subArrayRanges(int[] nums) {
-        long result=0;
-        Stack<Integer> inc=new Stack<>();
-        Stack<Integer> dec=new Stack<>();
-        for(int i=0;i<=nums.length;i++){
-            while(!inc.isEmpty() && (i==nums.length|| nums[inc.peek()]<nums[i])){
-                int currIndex=inc.pop();
-                int leftBound=inc.isEmpty() ?-1 :inc.peek();
-                int rightBound=i;
-                result+=(currIndex-leftBound)*(rightBound-currIndex)*(long) nums[currIndex];
+        int n = nums.length;
+        Deque<Integer> highs = new ArrayDeque<>();
+        Deque<Integer> lows = new ArrayDeque<>();
+        long ans = 0;
+
+        for (int r = 0; r <= n; r++) {
+            while (!highs.isEmpty() && (r == n || nums[highs.peek()] <= nums[r])) {
+                int i = highs.pop();
+                int left = highs.isEmpty() ? -1 : highs.peek();
+                ans += (long) nums[i] * (i - left) * (r - i);
             }
-            while(!dec.isEmpty() && (i==nums.length || nums[dec.peek()]>nums[i])){
-                int currIndex=dec.pop();
-                int leftBound=dec.isEmpty()? -1 :dec.peek();
-                int rightBound=i;
-                result -=(currIndex-leftBound)*(rightBound-currIndex)*(long) nums[currIndex];
+
+            while (!lows.isEmpty() && (r == n || nums[lows.peek()] >= nums[r])) {
+                int i = lows.pop();
+                int left = lows.isEmpty() ? -1 : lows.peek();
+                ans -= (long) nums[i] * (i - left) * (r - i);
             }
-            inc.push(i);
-            dec.push(i);
+
+            if (r < n) {
+                highs.push(r);
+                lows.push(r);
+            }
         }
-        return result;
+        return ans;
     }
 }
