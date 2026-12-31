@@ -2635,6 +2635,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0886-possible-bipartition](https://github.com/Kasa1905/TheDSADiary/tree/master/0886-possible-bipartition) |
 | [0913-cat-and-mouse](https://github.com/Kasa1905/TheDSADiary/tree/master/0913-cat-and-mouse) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/Kasa1905/TheDSADiary/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Kasa1905/TheDSADiary/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/Kasa1905/TheDSADiary/tree/master/3310-remove-methods-from-project) |
