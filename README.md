@@ -476,6 +476,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [0956-tallest-billboard](https://github.com/Kasa1905/TheDSADiary/tree/master/0956-tallest-billboard) |
 | [0957-prison-cells-after-n-days](https://github.com/Kasa1905/TheDSADiary/tree/master/0957-prison-cells-after-n-days) |
+| [0959-regions-cut-by-slashes](https://github.com/Kasa1905/TheDSADiary/tree/master/0959-regions-cut-by-slashes) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1050,6 +1051,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0928-minimize-malware-spread-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0928-minimize-malware-spread-ii) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0952-largest-component-size-by-common-factor](https://github.com/Kasa1905/TheDSADiary/tree/master/0952-largest-component-size-by-common-factor) |
+| [0959-regions-cut-by-slashes](https://github.com/Kasa1905/TheDSADiary/tree/master/0959-regions-cut-by-slashes) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1420,6 +1422,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0938-range-sum-of-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/0938-range-sum-of-bst) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0951-flip-equivalent-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0951-flip-equivalent-binary-trees) |
+| [0959-regions-cut-by-slashes](https://github.com/Kasa1905/TheDSADiary/tree/master/0959-regions-cut-by-slashes) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1578,6 +1581,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0953-verifying-an-alien-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0953-verifying-an-alien-dictionary) |
 | [0954-array-of-doubled-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/0954-array-of-doubled-pairs) |
 | [0957-prison-cells-after-n-days](https://github.com/Kasa1905/TheDSADiary/tree/master/0957-prison-cells-after-n-days) |
+| [0959-regions-cut-by-slashes](https://github.com/Kasa1905/TheDSADiary/tree/master/0959-regions-cut-by-slashes) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
@@ -2435,6 +2439,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0909-snakes-and-ladders](https://github.com/Kasa1905/TheDSADiary/tree/master/0909-snakes-and-ladders) |
 | [0931-minimum-falling-path-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0931-minimum-falling-path-sum) |
 | [0934-shortest-bridge](https://github.com/Kasa1905/TheDSADiary/tree/master/0934-shortest-bridge) |
+| [0959-regions-cut-by-slashes](https://github.com/Kasa1905/TheDSADiary/tree/master/0959-regions-cut-by-slashes) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Kasa1905/TheDSADiary/tree/master/1260-shift-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Kasa1905/TheDSADiary/tree/master/1992-find-all-groups-of-farmland) |
@@ -2726,6 +2731,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0928-minimize-malware-spread-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0928-minimize-malware-spread-ii) |
 | [0934-shortest-bridge](https://github.com/Kasa1905/TheDSADiary/tree/master/0934-shortest-bridge) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0959-regions-cut-by-slashes](https://github.com/Kasa1905/TheDSADiary/tree/master/0959-regions-cut-by-slashes) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -3479,4 +3485,8 @@ Each problem folder typically includes the accepted Java solution, problem notes
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kasa1905/TheDSADiary/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Planar Graph
+|  |
+| ------- |
+| [0959-regions-cut-by-slashes](https://github.com/Kasa1905/TheDSADiary/tree/master/0959-regions-cut-by-slashes) |
 <!---LeetCode Topics End-->
