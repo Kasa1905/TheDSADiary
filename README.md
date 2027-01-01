@@ -482,6 +482,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0962-maximum-width-ramp](https://github.com/Kasa1905/TheDSADiary/tree/master/0962-maximum-width-ramp) |
 | [0963-minimum-area-rectangle-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0963-minimum-area-rectangle-ii) |
 | [0966-vowel-spellchecker](https://github.com/Kasa1905/TheDSADiary/tree/master/0966-vowel-spellchecker) |
+| [0969-pancake-sorting](https://github.com/Kasa1905/TheDSADiary/tree/master/0969-pancake-sorting) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1013,6 +1014,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0948-bag-of-tokens](https://github.com/Kasa1905/TheDSADiary/tree/master/0948-bag-of-tokens) |
 | [0954-array-of-doubled-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/0954-array-of-doubled-pairs) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0955-delete-columns-to-make-sorted-ii) |
+| [0969-pancake-sorting](https://github.com/Kasa1905/TheDSADiary/tree/master/0969-pancake-sorting) |
 | [1386-cinema-seat-allocation](https://github.com/Kasa1905/TheDSADiary/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Kasa1905/TheDSADiary/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -1164,6 +1166,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0948-bag-of-tokens](https://github.com/Kasa1905/TheDSADiary/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Kasa1905/TheDSADiary/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0954-array-of-doubled-pairs](https://github.com/Kasa1905/TheDSADiary/tree/master/0954-array-of-doubled-pairs) |
+| [0969-pancake-sorting](https://github.com/Kasa1905/TheDSADiary/tree/master/0969-pancake-sorting) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -2115,6 +2118,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/Kasa1905/TheDSADiary/tree/master/0948-bag-of-tokens) |
 | [0962-maximum-width-ramp](https://github.com/Kasa1905/TheDSADiary/tree/master/0962-maximum-width-ramp) |
+| [0969-pancake-sorting](https://github.com/Kasa1905/TheDSADiary/tree/master/0969-pancake-sorting) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kasa1905/TheDSADiary/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kasa1905/TheDSADiary/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kasa1905/TheDSADiary/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
