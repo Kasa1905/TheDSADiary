@@ -901,6 +901,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0956-tallest-billboard](https://github.com/Kasa1905/TheDSADiary/tree/master/0956-tallest-billboard) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [0964-least-operators-to-express-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0964-least-operators-to-express-number) |
+| [0968-binary-tree-cameras](https://github.com/Kasa1905/TheDSADiary/tree/master/0968-binary-tree-cameras) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -1327,6 +1328,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0951-flip-equivalent-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0965-univalued-binary-tree) |
+| [0968-binary-tree-cameras](https://github.com/Kasa1905/TheDSADiary/tree/master/0968-binary-tree-cameras) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Kasa1905/TheDSADiary/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2846-minimum-edge-weight-equilibrium-queries-in-a-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/2846-minimum-edge-weight-equilibrium-queries-in-a-tree) |
@@ -1434,6 +1436,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0951-flip-equivalent-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0951-flip-equivalent-binary-trees) |
 | [0959-regions-cut-by-slashes](https://github.com/Kasa1905/TheDSADiary/tree/master/0959-regions-cut-by-slashes) |
 | [0965-univalued-binary-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0965-univalued-binary-tree) |
+| [0968-binary-tree-cameras](https://github.com/Kasa1905/TheDSADiary/tree/master/0968-binary-tree-cameras) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kasa1905/TheDSADiary/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -2583,6 +2586,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0951-flip-equivalent-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0965-univalued-binary-tree) |
+| [0968-binary-tree-cameras](https://github.com/Kasa1905/TheDSADiary/tree/master/0968-binary-tree-cameras) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Kasa1905/TheDSADiary/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Interactive
@@ -2906,6 +2910,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0687-longest-univalue-path](https://github.com/Kasa1905/TheDSADiary/tree/master/0687-longest-univalue-path) |
 | [0834-sum-of-distances-in-tree](https://github.com/Kasa1905/TheDSADiary/tree/master/0834-sum-of-distances-in-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Kasa1905/TheDSADiary/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [0968-binary-tree-cameras](https://github.com/Kasa1905/TheDSADiary/tree/master/0968-binary-tree-cameras) |
 ## Bidirectional Search
 |  |
 | ------- |
