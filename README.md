@@ -715,6 +715,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0952-largest-component-size-by-common-factor](https://github.com/Kasa1905/TheDSADiary/tree/master/0952-largest-component-size-by-common-factor) |
 | [0957-prison-cells-after-n-days](https://github.com/Kasa1905/TheDSADiary/tree/master/0957-prison-cells-after-n-days) |
 | [0963-minimum-area-rectangle-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0963-minimum-area-rectangle-ii) |
+| [0964-least-operators-to-express-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0964-least-operators-to-express-number) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Kasa1905/TheDSADiary/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -898,6 +899,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
 | [0956-tallest-billboard](https://github.com/Kasa1905/TheDSADiary/tree/master/0956-tallest-billboard) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0960-delete-columns-to-make-sorted-iii) |
+| [0964-least-operators-to-express-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0964-least-operators-to-express-number) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -2940,6 +2942,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0773-sliding-puzzle](https://github.com/Kasa1905/TheDSADiary/tree/master/0773-sliding-puzzle) |
 | [0894-all-possible-full-binary-trees](https://github.com/Kasa1905/TheDSADiary/tree/master/0894-all-possible-full-binary-trees) |
 | [0913-cat-and-mouse](https://github.com/Kasa1905/TheDSADiary/tree/master/0913-cat-and-mouse) |
+| [0964-least-operators-to-express-number](https://github.com/Kasa1905/TheDSADiary/tree/master/0964-least-operators-to-express-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Kasa1905/TheDSADiary/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Brute-Force Search
 |  |
