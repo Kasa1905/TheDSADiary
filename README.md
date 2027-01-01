@@ -477,6 +477,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0956-tallest-billboard](https://github.com/Kasa1905/TheDSADiary/tree/master/0956-tallest-billboard) |
 | [0957-prison-cells-after-n-days](https://github.com/Kasa1905/TheDSADiary/tree/master/0957-prison-cells-after-n-days) |
 | [0959-regions-cut-by-slashes](https://github.com/Kasa1905/TheDSADiary/tree/master/0959-regions-cut-by-slashes) |
+| [0960-delete-columns-to-make-sorted-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -892,6 +893,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0940-distinct-subsequences-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0940-distinct-subsequences-ii) |
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
 | [0956-tallest-billboard](https://github.com/Kasa1905/TheDSADiary/tree/master/0956-tallest-billboard) |
+| [0960-delete-columns-to-make-sorted-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -1807,6 +1809,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0949-largest-time-for-given-digits](https://github.com/Kasa1905/TheDSADiary/tree/master/0949-largest-time-for-given-digits) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0953-verifying-an-alien-dictionary) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0955-delete-columns-to-make-sorted-ii) |
+| [0960-delete-columns-to-make-sorted-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
