@@ -481,6 +481,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0962-maximum-width-ramp](https://github.com/Kasa1905/TheDSADiary/tree/master/0962-maximum-width-ramp) |
 | [0963-minimum-area-rectangle-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0963-minimum-area-rectangle-ii) |
+| [0966-vowel-spellchecker](https://github.com/Kasa1905/TheDSADiary/tree/master/0966-vowel-spellchecker) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Kasa1905/TheDSADiary/tree/master/1254-number-of-closed-islands) |
@@ -1594,6 +1595,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0959-regions-cut-by-slashes](https://github.com/Kasa1905/TheDSADiary/tree/master/0959-regions-cut-by-slashes) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0963-minimum-area-rectangle-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0963-minimum-area-rectangle-ii) |
+| [0966-vowel-spellchecker](https://github.com/Kasa1905/TheDSADiary/tree/master/0966-vowel-spellchecker) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Kasa1905/TheDSADiary/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kasa1905/TheDSADiary/tree/master/1357-apply-discount-every-n-orders) |
@@ -1820,6 +1822,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0953-verifying-an-alien-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0953-verifying-an-alien-dictionary) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/Kasa1905/TheDSADiary/tree/master/0960-delete-columns-to-make-sorted-iii) |
+| [0966-vowel-spellchecker](https://github.com/Kasa1905/TheDSADiary/tree/master/0966-vowel-spellchecker) |
 | [1021-remove-outermost-parentheses](https://github.com/Kasa1905/TheDSADiary/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Kasa1905/TheDSADiary/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
