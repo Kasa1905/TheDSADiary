@@ -460,6 +460,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0932-beautiful-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0932-beautiful-array) |
 | [0934-shortest-bridge](https://github.com/Kasa1905/TheDSADiary/tree/master/0934-shortest-bridge) |
 | [0937-reorder-data-in-log-files](https://github.com/Kasa1905/TheDSADiary/tree/master/0937-reorder-data-in-log-files) |
+| [0939-minimum-area-rectangle](https://github.com/Kasa1905/TheDSADiary/tree/master/0939-minimum-area-rectangle) |
 | [0941-valid-mountain-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0941-valid-mountain-array) |
 | [0942-di-string-match](https://github.com/Kasa1905/TheDSADiary/tree/master/0942-di-string-match) |
 | [0943-find-the-shortest-superstring](https://github.com/Kasa1905/TheDSADiary/tree/master/0943-find-the-shortest-superstring) |
@@ -705,6 +706,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0920-number-of-music-playlists](https://github.com/Kasa1905/TheDSADiary/tree/master/0920-number-of-music-playlists) |
 | [0927-three-equal-parts](https://github.com/Kasa1905/TheDSADiary/tree/master/0927-three-equal-parts) |
 | [0932-beautiful-array](https://github.com/Kasa1905/TheDSADiary/tree/master/0932-beautiful-array) |
+| [0939-minimum-area-rectangle](https://github.com/Kasa1905/TheDSADiary/tree/master/0939-minimum-area-rectangle) |
 | [0952-largest-component-size-by-common-factor](https://github.com/Kasa1905/TheDSADiary/tree/master/0952-largest-component-size-by-common-factor) |
 | [0957-prison-cells-after-n-days](https://github.com/Kasa1905/TheDSADiary/tree/master/0957-prison-cells-after-n-days) |
 | [1140-stone-game-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/1140-stone-game-ii) |
@@ -1145,6 +1147,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0922-sort-array-by-parity-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/Kasa1905/TheDSADiary/tree/master/0923-3sum-with-multiplicity) |
 | [0937-reorder-data-in-log-files](https://github.com/Kasa1905/TheDSADiary/tree/master/0937-reorder-data-in-log-files) |
+| [0939-minimum-area-rectangle](https://github.com/Kasa1905/TheDSADiary/tree/master/0939-minimum-area-rectangle) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Kasa1905/TheDSADiary/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0948-bag-of-tokens](https://github.com/Kasa1905/TheDSADiary/tree/master/0948-bag-of-tokens) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Kasa1905/TheDSADiary/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -1568,6 +1571,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0928-minimize-malware-spread-ii](https://github.com/Kasa1905/TheDSADiary/tree/master/0928-minimize-malware-spread-ii) |
 | [0929-unique-email-addresses](https://github.com/Kasa1905/TheDSADiary/tree/master/0929-unique-email-addresses) |
 | [0930-binary-subarrays-with-sum](https://github.com/Kasa1905/TheDSADiary/tree/master/0930-binary-subarrays-with-sum) |
+| [0939-minimum-area-rectangle](https://github.com/Kasa1905/TheDSADiary/tree/master/0939-minimum-area-rectangle) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Kasa1905/TheDSADiary/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0952-largest-component-size-by-common-factor](https://github.com/Kasa1905/TheDSADiary/tree/master/0952-largest-component-size-by-common-factor) |
 | [0953-verifying-an-alien-dictionary](https://github.com/Kasa1905/TheDSADiary/tree/master/0953-verifying-an-alien-dictionary) |
@@ -3003,6 +3007,7 @@ Each problem folder typically includes the accepted Java solution, problem notes
 | [0858-mirror-reflection](https://github.com/Kasa1905/TheDSADiary/tree/master/0858-mirror-reflection) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/Kasa1905/TheDSADiary/tree/master/0892-surface-area-of-3d-shapes) |
+| [0939-minimum-area-rectangle](https://github.com/Kasa1905/TheDSADiary/tree/master/0939-minimum-area-rectangle) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Kasa1905/TheDSADiary/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Euclidean Algorithm
 |  |
